@@ -1,0 +1,12 @@
+[
+  { "name": "哈尔滨红肠", "category": "非遗食品", "summary": "哈尔滨红肠制作技艺为省级非遗，商委红肠制作技艺入选市级非遗。以果木熏制，肉质紧实、蒜香浓郁，是哈尔滨最具代表性的特产。", "area": "道外区", "source_url": "https://www.harbin.gov.cn/haerbin/c104546/202611/c01_1159800.shtml", "source_name": "哈尔滨市人民政府" },
+  { "name": "锅包肉", "category": "招牌菜", "summary": "哈尔滨是锅包肉发源地，精选里脊肉炸至外皮金黄酥脆，配酸甜酱汁，咬下声响清脆、酸甜适口，是城市标志性美食。", "area": "哈尔滨市", "source_url": "https://www.harbin.gov.cn/haerbin/c100112/202501/c01_1040275.shtml", "source_name": "哈尔滨市人民政府" },
+  { "name": "大列巴", "category": "小吃", "summary": "俄式大面包，麦香醇厚、外皮焦脆、内瓤松软微酸，配红肠、格瓦斯食用，是哈尔滨中西饮食文化融合的经典主食。", "area": "哈尔滨市", "source_url": "https://www.harbin.gov.cn/haerbin/c100112/202501/c01_1040275.shtml", "source_name": "哈尔滨市人民政府" },
+  { "name": "马迭尔冰棍", "category": "非遗食品", "summary": "马迭尔传统饮食制作技艺入选市级非遗。百年历史的马迭尔冰棍奶香纯正、甜而不腻，是游客来哈人手一根的必尝甜品。", "area": "道里区", "source_url": "https://www.harbin.gov.cn/haerbin/c104546/202611/c01_1159800.shtml", "source_name": "哈尔滨市人民政府" },
+  { "name": "铁锅炖", "category": "招牌菜", "summary": "大鹅、排骨、江鱼等与时蔬在大铁锅中慢炖入味，锅边贴上玉米饼吸饱汤汁，是东北人待客的经典佳肴。", "area": "哈尔滨市", "source_url": "https://www.harbin.gov.cn/haerbin/c100112/202501/c01_1040275.shtml", "source_name": "哈尔滨市人民政府" },
+  { "name": "秋林格瓦斯", "category": "小吃", "summary": "以俄式大列巴面包为原料经乳酸菌与酵母菌发酵酿制，色泽近似啤酒，酸甜适度、麦香独特，是哈尔滨特色的发酵饮料。", "area": "哈尔滨市", "source_url": "https://www.harbin.gov.cn/haerbin/c100112/202501/c01_1040275.shtml", "source_name": "哈尔滨市人民政府" },
+  { "name": "得莫利炖鱼", "category": "招牌菜", "summary": "方正县得莫利一带的招牌江鱼菜，以鲜活江鱼配豆腐、粉条等大锅炖煮，鱼肉鲜嫩、汤汁浓郁，远近闻名。", "area": "方正县", "source_url": "https://www.harbin.gov.cn/haerbin/c100112/202511/c01_1089041.shtml", "source_name": "哈尔滨市人民政府" },
+  { "name": "老鼎丰糕点", "category": "小吃", "summary": "百年老字号老鼎丰传承古法糕点制作技艺，桃酥、长白糕、冰点心等品类丰富，香甜软糯，是几代哈尔滨人的味觉记忆。", "area": "哈尔滨市", "source_url": "https://www.harbin.gov.cn/haerbin/c100112/202511/c01_1089041.shtml", "source_name": "哈尔滨市人民政府" },
+  { "name": "冻梨", "category": "小吃", "summary": "东北冬季特色，梨经低温冷冻后自然变黑，化冻后吸食汁水，冰凉清甜、半是冰爽半是甜，是冰城冬日的独特体验。", "area": "哈尔滨市", "source_url": "https://www.harbin.gov.cn/haerbin/c100112/202511/c01_1089041.shtml", "source_name": "哈尔滨市人民政府" },
+  { "name": "东北水饺", "category": "小吃", "summary": "皮薄馅大的东北水饺，馅料饱满、汁多味浓，是哈尔滨人日常与节庆待客都离不开的家常主食。", "area": "哈尔滨市", "source_url": "https://www.harbin.gov.cn/haerbin/c100112/202501/c01_1040275.shtml", "source_name": "哈尔滨市人民政府" }
+]

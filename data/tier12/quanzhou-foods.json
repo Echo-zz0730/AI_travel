@@ -1,0 +1,74 @@
+[
+  {
+    "name": "面线糊",
+    "category": "小吃",
+    "summary": "以细如发丝的米面线配海鲜、猪杂熬成糊汤，撒胡椒粉与葱花，汤头鲜滑暖胃，是泉州人最日常的早餐。",
+    "area": "鲤城区（古城）",
+    "source_url": "https://www.quanzhou.gov.cn/zfb/xxgk/zfxxgkzl/qzdt/qzyw/201309/t20130911_141143.htm",
+    "source_name": "泉州市人民政府"
+  },
+  {
+    "name": "烧肉粽（泉州肉粽）",
+    "category": "小吃",
+    "summary": "糯米配香菇、板栗、红烧肉等，用箬叶包裹蒸煮，油润咸香、糯而不烂，是泉州端午与日常的招牌小吃。",
+    "area": "鲤城区东街",
+    "source_url": "https://www.quanzhou.gov.cn/zfb/xxgk/zfxxgkzl/qzdt/qzyw/201309/t20130911_141143.htm",
+    "source_name": "泉州市人民政府"
+  },
+  {
+    "name": "安海土笋冻",
+    "category": "小吃",
+    "summary": "以海滩星虫熬煮出胶质凝成冻，配蒜蓉、醋、酱油蘸食，晶莹爽滑、清凉鲜甜，发源于晋江安海。",
+    "area": "晋江市安海镇",
+    "source_url": "https://www.quanzhou.gov.cn/zfb/xxgk/zfxxgkzl/qzdt/qzyw/201307/t20130708_140876.htm",
+    "source_name": "泉州市人民政府"
+  },
+  {
+    "name": "蚝仔煎（海蛎煎）",
+    "category": "招牌菜",
+    "summary": "新鲜海蛎拌地瓜粉浆与蒜苗入锅煎制，再淋蛋液，外酥里嫩、海味十足，是闽南沿海的经典美味。",
+    "area": "泉州沿海",
+    "source_url": "https://www.quanzhou.gov.cn/zfb/xxgk/zfxxgkzl/qzdt/qzyw/201309/t20130911_141143.htm",
+    "source_name": "泉州市人民政府"
+  },
+  {
+    "name": "石花膏",
+    "category": "小吃",
+    "summary": "用石花菜熬煮凝结成膏，刮成细条配糖水与蜂蜜，冰凉清甜、降火解暑，是泉州传统消夏甜品。",
+    "area": "鲤城区",
+    "source_url": "https://www.quanzhou.gov.cn/zfb/xxgk/zfxxgkzl/qzdt/qzyw/201309/t20130911_141143.htm",
+    "source_name": "泉州市人民政府"
+  },
+  {
+    "name": "泉州水丸",
+    "category": "小吃",
+    "summary": "鱼肉或猪肉捶打成茸捏丸，口感弹韧，可煮汤、配面线糊，鲜香爽滑，是泉州人餐桌常见的小吃。",
+    "area": "泉州",
+    "source_url": "https://www.quanzhou.gov.cn/zfb/xxgk/zfxxgkzl/qzdt/qzyw/201309/t20130911_141143.htm",
+    "source_name": "泉州市人民政府"
+  },
+  {
+    "name": "姜母鸭",
+    "category": "招牌菜",
+    "summary": "老姜与麻油煸香后同番鸭慢炖，姜香浓郁、鸭肉酥烂，汤汁醇厚，是闽南冬日滋补的招牌菜。",
+    "area": "泉州市区",
+    "source_url": "https://www.quanzhou.gov.cn/gastronomy/ch/scdt/sdxw/202605/t20260530_3296044.htm",
+    "source_name": "泉州市人民政府"
+  },
+  {
+    "name": "润饼菜",
+    "category": "小吃",
+    "summary": "薄如蝉翼的润饼皮卷胡萝卜丝、豆干、海苔、花生碎等馅料，口感清爽丰富，是闽南节令与家常小吃。",
+    "area": "泉州市区",
+    "source_url": "https://www.quanzhou.gov.cn/gastronomy/ch/scdt/sdxw/202605/t20260530_3296044.htm",
+    "source_name": "泉州市人民政府"
+  },
+  {
+    "name": "牛肉羹",
+    "category": "招牌菜",
+    "summary": "牛肉捶打后裹地瓜粉入滚汤汆熟，肉嫩汤鲜，配咸饭是海丝泉州的经典味觉记忆。",
+    "area": "泉州（石狮、官桥等地）",
+    "source_url": "https://cbtb.quanzhou.gov.cn/zwgk/zdgk/rddbjy/202411/t20241122_3108685.htm",
+    "source_name": "泉州市文化广电和旅游局"
+  }
+]

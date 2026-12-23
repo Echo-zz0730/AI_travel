@@ -1,0 +1,82 @@
+[
+  {
+    "name": "庐州烤鸭",
+    "category": "招牌菜",
+    "area": "合肥",
+    "summary": "合肥传统名菜，原为宫廷御膳，选用麻鸭经卤制、果木挂炉烤制，皮酥肉嫩、咸鲜不腻。",
+    "source_url": "https://ct.ah.gov.cn/group2/M00/02/D8/wKg8FGQRgs2AHyPEAAU0_HzJ3kc812.pdf",
+    "source_name": "安徽省文化和旅游厅（徽菜菜品术语）"
+  },
+  {
+    "name": "吴山贡鹅",
+    "category": "非遗食品",
+    "area": "合肥",
+    "summary": "产自长丰县吴山镇的传统卤鹅，色泽清爽、香气浓郁，制作技艺列入省级非遗代表性项目。",
+    "source_url": "https://www.ah.gov.cn/szf/zfgb/554149651.html",
+    "source_name": "安徽省人民政府"
+  },
+  {
+    "name": "李鸿章大杂烩",
+    "category": "招牌菜",
+    "area": "合肥",
+    "summary": "以海参、鸡肉、鱼肚等精华原料用高汤慢炖而成，咸鲜醇香，是合肥宴客名菜。",
+    "source_url": "https://ct.ah.gov.cn/group2/M00/02/D8/wKg8FGQRgs2AHyPEAAU0_HzJ3kc812.pdf",
+    "source_name": "安徽省文化和旅游厅（徽菜菜品术语）"
+  },
+  {
+    "name": "三河米饺",
+    "category": "小吃",
+    "area": "合肥",
+    "summary": "肥西三河古镇传统小吃，米粉做皮、白米虾等做馅，油炸后外酥内软，与太平军三河大捷相关。",
+    "source_url": "https://ct.ah.gov.cn/zwxw/wlyw/8739031.html",
+    "source_name": "安徽省文化和旅游厅"
+  },
+  {
+    "name": "下塘烧饼",
+    "category": "小吃",
+    "area": "合肥",
+    "summary": "长丰下塘传统烧饼，用穹形吊炉炭火烤制，外焦内软、冷而不硬，为合肥市级非遗。",
+    "source_url": "https://ct.ah.gov.cn/group2/M00/02/D8/wKg8FGQRgs2AHyPEAAU0_HzJ3kc812.pdf",
+    "source_name": "安徽省文化和旅游厅（徽菜菜品术语）"
+  },
+  {
+    "name": "庐江小红头",
+    "category": "非遗食品",
+    "area": "合肥",
+    "summary": "庐江传统名点，形似石榴花、顶端点红，油糖滋润、甘腴细腻，制作技艺列入省级非遗。",
+    "source_url": "https://www.ah.gov.cn/szf/zfgb/554149651.html",
+    "source_name": "安徽省人民政府"
+  },
+  {
+    "name": "肥西老母鸡汤",
+    "category": "招牌菜",
+    "area": "合肥",
+    "summary": "以肥西土鸡经老火慢炖，汤清透黄、滋味醇厚，是合肥农家风味的代表菜。",
+    "source_url": "https://ct.ah.gov.cn/zwxw/wlyw/8739031.html",
+    "source_name": "安徽省文化和旅游厅"
+  },
+  {
+    "name": "合肥小龙虾",
+    "category": "招牌菜",
+    "area": "合肥",
+    "summary": "合肥特色餐饮名品，以小龙虾加多种香辛料烹制，麻辣鲜香，深受食客喜爱。",
+    "source_url": "https://ct.ah.gov.cn/group2/M00/02/D8/wKg8FGQRgs2AHyPEAAU0_HzJ3kc812.pdf",
+    "source_name": "安徽省文化和旅游厅（徽菜菜品术语）"
+  },
+  {
+    "name": "庐州鸭油烧饼",
+    "category": "小吃",
+    "area": "合肥",
+    "summary": "合肥传统名点，以鸭油和面烤制，层次分明、香脆可口，咸甜适中。",
+    "source_url": "https://ct.ah.gov.cn/group2/M00/02/D8/wKg8FGQRgs2AHyPEAAU0_HzJ3kc812.pdf",
+    "source_name": "安徽省文化和旅游厅（徽菜菜品术语）"
+  },
+  {
+    "name": "三河小炒",
+    "category": "招牌菜",
+    "area": "合肥",
+    "summary": "合肥土菜代表，以肉丝、酱干、水芹等合炒，醋香扑鼻、清脆爽口，是江淮经典名菜。",
+    "source_url": "https://ct.ah.gov.cn/group2/M00/02/D8/wKg8FGQRgs2AHyPEAAU0_HzJ3kc812.pdf",
+    "source_name": "安徽省文化和旅游厅（徽菜菜品术语）"
+  }
+]

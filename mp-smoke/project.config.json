@@ -1,0 +1,15 @@
+{
+  "description": "最小冒烟工程",
+  "compileType": "miniprogram",
+  "libVersion": "2.19.4",
+  "appid": "touristappid",
+  "projectname": "mp-smoke",
+  "setting": {
+    "urlCheck": false,
+    "es6": true,
+    "enhance": false,
+    "postcss": true,
+    "minified": false
+  },
+  "condition": {}
+}

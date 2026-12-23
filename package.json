@@ -1,0 +1,26 @@
+{
+  "name": "ai-travel-companion",
+  "version": "1.1.0",
+  "private": true,
+  "type": "module",
+  "description": "AI伴游 · 低成本可执行小程序",
+  "scripts": {
+    "start": "node server/server.js",
+    "test": "node tests/run.mjs",
+    "sync": "node tools/sync-core.mjs",
+    "build:h5": "node tools/build-h5.mjs",
+    "import:gitee": "node scripts/import-gitee-data.js",
+    "build:tier2": "node scripts/build-tier2-data.js",
+    "import:tier2": "node scripts/import-tier2-data.js",
+    "build:tier12": "node scripts/build-tier12-data.js",
+    "import:tier12": "node scripts/import-tier12-data.js",
+    "build:poi": "node scripts/import-gitee-data.js && node scripts/import-tier2-data.js",
+    "verify": "node tools/verify.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "better-sqlite3": "^12.11.1"
+  }
+}

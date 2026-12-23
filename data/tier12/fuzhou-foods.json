@@ -1,0 +1,12 @@
+[
+  { "name": "佛跳墙", "category": "招牌菜", "summary": "闽菜之首，聚春园佛跳墙制作技艺为国家级非遗。以鲍鱼、海参、鱼翅、鸽蛋等山珍海味慢火煨制，坛启荤香四溢，汤浓味醇。", "area": "鼓楼区", "source_url": "https://wlj.fuzhou.gov.cn/zwgk/ztzl/fzlyzn/wlml/202112/t20211210_4267072.htm", "source_name": "福州市文化和旅游局" },
+  { "name": "福州鱼丸", "category": "小吃", "summary": "以海鱼捶茸制皮，包入猪肉馅，煮熟后圆润浮起、咬开汤汁迸发，鱼鲜与肉香交融，弹牙爽口，是福州最具代表性的市井风味。", "area": "福州市", "source_url": "https://swj.fuzhou.gov.cn/zfxxgkzl/gkml/gzdt_32381/202105/P020251117575622315359.pdf", "source_name": "福州市商务局" },
+  { "name": "扁肉燕", "category": "小吃", "summary": "以木槌将猪肉捶打成薄如蝉翼的燕皮，再裹入鲜肉馅蒸熟，皮嫩馅鲜，形似长春花，是老福州节庆必备的传统小吃。", "area": "鼓楼区", "source_url": "https://wlj.fuzhou.gov.cn/zwgk/ztzl/fzlyzn/wlml/202112/t20211210_4267072.htm", "source_name": "福州市文化和旅游局" },
+  { "name": "锅边糊", "category": "小吃", "summary": "米浆沿热锅边浇匀起皮后铲入汤中，配以虾米、蛤蜊等煮成，汤清味鲜、锅边薄嫩，是福州人清晨最熟悉的烟火早餐。", "area": "福州市", "source_url": "https://swj.fuzhou.gov.cn/zfxxgkzl/gkml/gzdt_32381/202105/P020251117575622315359.pdf", "source_name": "福州市商务局" },
+  { "name": "海蛎饼", "category": "小吃", "summary": "面浆包裹新鲜海蛎、胡萝卜、葱花等食材高温油炸，外酥里嫩，海蛎的鲜与面浆的香融合，是福州街头的经典炸物。", "area": "福州市", "source_url": "https://swj.fuzhou.gov.cn/zfxxgkzl/gkml/gzdt_32381/202105/P020251117575622315359.pdf", "source_name": "福州市商务局" },
+  { "name": "芋泥", "category": "小吃", "summary": "选用槟榔芋蒸熟捣泥，拌入猪油与糖，口感绵密香甜、细腻顺滑，是闽菜宴席中收尾的传统甜点。", "area": "福州市", "source_url": "https://swj.fuzhou.gov.cn/zfxxgkzl/gkml/gzdt_32381/202105/P020251117575622315359.pdf", "source_name": "福州市商务局" },
+  { "name": "光饼", "category": "小吃", "summary": "以面粉烤制而成的小圆饼，外皮焦香、内里松软，相传与戚继光抗倭有关，可单食也可夹肉、夹菜，是福州传统面点。", "area": "福州市", "source_url": "https://swj.fuzhou.gov.cn/zfxxgkzl/gkml/gzdt_32381/202105/P020251117575622315359.pdf", "source_name": "福州市商务局" },
+  { "name": "荔枝肉", "category": "招牌菜", "summary": "猪里脊切花刀油炸后卷曲如荔枝，配酸甜芡汁，外酥内嫩、酸甜可口，是福州家喻户晓的经典闽菜。", "area": "福州市", "source_url": "https://swj.fuzhou.gov.cn/zfxxgkzl/gkml/gzdt_32381/202105/P020251117575622315359.pdf", "source_name": "福州市商务局" },
+  { "name": "鸡汤汆海蚌", "category": "招牌菜", "summary": "以鲜海蚌片与滚烫鸡汤汆制而成，蚌肉脆嫩、鸡汤清鲜，讲究火候与鲜味，是福州闽菜中极富代表性的海味名馔。", "area": "福州市", "source_url": "https://swj.fuzhou.gov.cn/zfxxgkzl/gkml/gzdt_32381/202105/P020251117575622315359.pdf", "source_name": "福州市商务局" },
+  { "name": "福州肉松", "category": "非遗食品", "summary": "鼎鼎肉松制作技艺为省级非遗，以新鲜猪瘦肉经多道手工工序炒制，口感蓬松细腻、咸鲜适口，是福州久负盛名的佐餐名食。", "area": "福州市", "source_url": "https://wlj.fuzhou.gov.cn/zwgk/ztzl/fzlyzn/wlml/202112/t20211210_4267072.htm", "source_name": "福州市文化和旅游局" }
+]

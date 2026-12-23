@@ -1,0 +1,12 @@
+[
+  { "name": "大连焖子", "category": "小吃", "summary": "以地瓜淀粉熬制切块，在平底锅小火煎至外皮金黄焦香、内里软糯，浇上蒜汁、麻酱，是大连街头最具代表性的市井小吃。", "area": "大连市", "source_url": "https://www.dl.gov.cn/art/2022/8/10/art_7938_2039029.html", "source_name": "大连市文化和旅游局" },
+  { "name": "三鲜焖子", "category": "招牌菜", "summary": "在煎焖子基础上浇入海参、虾仁、螺片等海鲜芡汁，咸鲜可口、香嫩诱人，是焖子从街头小吃升级而来的大连名菜。", "area": "大连市", "source_url": "https://www.dl.gov.cn/art/2022/8/10/art_7938_2039029.html", "source_name": "大连市文化和旅游局" },
+  { "name": "海胆水饺", "category": "招牌菜", "summary": "以新鲜海胆拌入猪肉馅包成饺子，煮熟后咬开满目金黄，海胆的鲜甜与肉末细嫩相融，是最能体现大连海味的饺子。", "area": "大连市", "source_url": "https://www.dl.gov.cn/art/2022/8/10/art_7938_2039009.html", "source_name": "大连市文化和旅游局" },
+  { "name": "旅顺海菜包子", "category": "小吃", "summary": "以海白菜、海麻线等时令海菜配猪肉丁为馅，烫面皮薄而有韧劲，刚出屉鲜气四溢，是大连滨海渔家的传统风味。", "area": "旅顺口区", "source_url": "https://wlj.dl.gov.cn/art/2026/10/30/art_11883_2541751.html", "source_name": "大连市文化和旅游局" },
+  { "name": "海胆饺子", "category": "招牌菜", "summary": "大连特色海鲜水饺代表，将海胆黄包入薄皮，馅料金黄、鲜甜纯净，被列入“一区一品12道鲜味”城市招牌美食。", "area": "大连市", "source_url": "https://wlj.dl.gov.cn/art/2026/10/30/art_11884_2541953.html", "source_name": "大连市文化和旅游局" },
+  { "name": "咸鱼饼子", "category": "小吃", "summary": "鲅鱼、偏口鱼等腌制晒干后煎香，配玉米面饼子同食，鱼油渗进饼子、咸香与玉米甜交融，是黄渤海沿岸渔家的老味道。", "area": "大连市", "source_url": "https://wlj.dl.gov.cn/art/2025/7/21/art_11511_2452159.html", "source_name": "大连市文化和旅游局" },
+  { "name": "炖杂拌儿鱼", "category": "招牌菜", "summary": "将多种海鱼一锅同炖，鱼肉细嫩、汤汁浓鲜，配菜同煮入味，是大连人餐桌上海味十足的家常炖菜。", "area": "大连市", "source_url": "https://wlj.dl.gov.cn/art/2025/7/21/art_11511_2452159.html", "source_name": "大连市文化和旅游局" },
+  { "name": "裙带菜炖豆腐", "category": "招牌菜", "summary": "以大连盛产的裙带菜与豆腐炖煮，海菜清爽、豆腐软嫩，汤鲜味淡、清淡适口，是滨城常见的海味家常菜。", "area": "大连市", "source_url": "https://wlj.dl.gov.cn/art/2025/7/21/art_11511_2452159.html", "source_name": "大连市文化和旅游局" },
+  { "name": "生蚝", "category": "招牌菜", "summary": "大连地处高盐冷水海域，生蚝肥美鲜甜，可蒜蓉蒸、芝士焗或生食刺身，是来大连不可错过的海鲜鲜味。", "area": "大连市", "source_url": "https://wlj.dl.gov.cn/art/2025/7/21/art_11511_2452159.html", "source_name": "大连市文化和旅游局" },
+  { "name": "辽菜传统烹饪技艺（大连海鲜菜）", "category": "非遗食品", "summary": "辽菜为国家级非遗，大连海鲜菜是其海味分支，以烧、炖、扒、熘等技法烹制鲍鱼、海参、大虾等，咸鲜脆嫩、醇厚香浓。", "area": "辽宁省", "source_url": "https://whly.ln.gov.cn/whly/tpxw/2025060614295359095", "source_name": "辽宁省文化和旅游厅" }
+]

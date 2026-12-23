@@ -1,0 +1,134 @@
+[
+  {
+    "food_id": "SH-F001",
+    "city": "上海",
+    "name": "上海本帮菜",
+    "category": "招牌菜",
+    "summary": "浓油赤酱、咸淡适中、甜上口咸收口的本地菜系，八宝鸭、油爆虾、草头圈子是代表。2014年本帮菜肴传统烹饪技艺列入国家级非遗。",
+    "area": "老城厢/豫园一带",
+    "source_url": "https://whlyj.sh.gov.cn/wbzx/20261202/c798791b86a6432b94605ea42f91a84f.html",
+    "source_name": "上海市文化和旅游局",
+    "metadata_json": {}
+  },
+  {
+    "food_id": "SH-F002",
+    "city": "上海",
+    "name": "南翔小笼馒头",
+    "category": "小吃",
+    "summary": "皮薄馅足褶匀，先开窗后喝汤，取猪前腿肉拌入肉皮冻蒸出汤汁。2014年制作技艺列入国家级非遗，豫园南翔馒头店是经典去处。",
+    "area": "豫园/南翔",
+    "source_url": "https://whlyj.sh.gov.cn/wbzx/20261202/c798791b86a6432b94605ea42f91a84f.html",
+    "source_name": "上海市文化和旅游局",
+    "metadata_json": {}
+  },
+  {
+    "food_id": "SH-F003",
+    "city": "上海",
+    "name": "功德林素食",
+    "category": "小吃",
+    "summary": "以豆腐、菌菇等食材仿荤素菜，素蟹粉、素鳝丝、素鱼片形似味美。2008年功德林素食制作技艺列入国家级非遗，是上海素食代表。",
+    "area": "黄河路/南京西路",
+    "source_url": "https://whlyj.sh.gov.cn/wbzx/20261202/c798791b86a6432b94605ea42f91a84f.html",
+    "source_name": "上海市文化和旅游局",
+    "metadata_json": {}
+  },
+  {
+    "food_id": "SH-F004",
+    "city": "上海",
+    "name": "生煎馒头",
+    "category": "小吃",
+    "summary": "底部金黄酥脆、面皮松软、汤汁饱满的上海经典早点，鲜肉或鲜肉虾仁馅，趁热蘸醋食用更佳。",
+    "area": "全城老字号",
+    "source_url": "https://whlyj.sh.gov.cn/wbzx/20261202/c798791b86a6432b94605ea42f91a84f.html",
+    "source_name": "上海市文化和旅游局",
+    "metadata_json": {}
+  },
+  {
+    "food_id": "SH-F005",
+    "city": "上海",
+    "name": "高桥松饼",
+    "category": "小吃",
+    "summary": "源于明末清初塌饼，酥皮层层叠叠薄如蝉翼，是浦东高桥名点。2007年列入首批上海市级非遗。",
+    "area": "浦东高桥",
+    "source_url": "https://whlyj.sh.gov.cn/wbzx/20261202/c798791b86a6432b94605ea42f91a84f.html",
+    "source_name": "上海市文化和旅游局",
+    "metadata_json": {}
+  },
+  {
+    "food_id": "SH-F006",
+    "city": "上海",
+    "name": "杏花楼广式月饼",
+    "category": "小吃",
+    "summary": "创立于1851年的老字号，将广式月饼带入上海，玫瑰细沙、五仁馅保留手工工艺。2007年列入首批上海市级非遗。",
+    "area": "福州路/黄浦",
+    "source_url": "https://whlyj.sh.gov.cn/wbzx/20261202/c798791b86a6432b94605ea42f91a84f.html",
+    "source_name": "上海市文化和旅游局",
+    "metadata_json": {}
+  },
+  {
+    "food_id": "SH-F007",
+    "city": "上海",
+    "name": "王家沙本帮点心",
+    "category": "小吃",
+    "summary": "1945年创立的点心老字号，蟹粉小笼、虾仁两面黄、八宝饭是招牌，四季时令点心轮番登场。2007年列入首批上海市级非遗。",
+    "area": "南京西路",
+    "source_url": "https://whlyj.sh.gov.cn/wbzx/20261202/c798791b86a6432b94605ea42f91a84f.html",
+    "source_name": "上海市文化和旅游局",
+    "metadata_json": {}
+  },
+  {
+    "food_id": "SH-F008",
+    "city": "上海",
+    "name": "老正兴本帮菜",
+    "category": "招牌菜",
+    "summary": "1862年创立的上海本帮菜老字号，招牌油爆河虾旺火快炒，虾壳酥香、虾肉鲜嫩。2011年列入上海市级非遗。",
+    "area": "福州路",
+    "source_url": "https://whlyj.sh.gov.cn/wbzx/20261202/c798791b86a6432b94605ea42f91a84f.html",
+    "source_name": "上海市文化和旅游局",
+    "metadata_json": {}
+  },
+  {
+    "food_id": "SH-F009",
+    "city": "上海",
+    "name": "王宝和蟹宴",
+    "category": "招牌菜",
+    "summary": "1744年创立的百年酒馆，以清水河蟹闻名，蟹粉菜肴、蟹粉小笼、蟹粉小馄饨一席尽显江南食蟹文化。2013年列入上海市级非遗。",
+    "area": "福州路",
+    "source_url": "https://whlyj.sh.gov.cn/wbzx/20261202/c798791b86a6432b94605ea42f91a84f.html",
+    "source_name": "上海市文化和旅游局",
+    "metadata_json": {}
+  },
+  {
+    "food_id": "SH-F010",
+    "city": "上海",
+    "name": "真如羊肉",
+    "category": "招牌菜",
+    "summary": "真如镇传统羊肉美食，白切羊肉肉质紧实不柴，切片蘸酱油最能尝鲜。2007年列入首批上海市级非遗。",
+    "area": "普陀真如",
+    "source_url": "https://whlyj.sh.gov.cn/wbzx/20261202/c798791b86a6432b94605ea42f91a84f.html",
+    "source_name": "上海市文化和旅游局",
+    "metadata_json": {}
+  },
+  {
+    "food_id": "SH-F011",
+    "city": "上海",
+    "name": "鼎丰乳腐",
+    "category": "小吃",
+    "summary": "传入上海百余年的传统酿造技艺，玫瑰、糟方、进京乳腐口感绵密咸甜适中。2007年列入首批上海市级非遗。",
+    "area": "奉贤",
+    "source_url": "https://whlyj.sh.gov.cn/wbzx/20261202/c798791b86a6432b94605ea42f91a84f.html",
+    "source_name": "上海市文化和旅游局",
+    "metadata_json": {}
+  },
+  {
+    "food_id": "SH-F012",
+    "city": "上海",
+    "name": "上海米糕",
+    "category": "小吃",
+    "summary": "松江叶榭软糕、崇明糕为代表，粳米糯米舂粉筛粉蒸制，松软甜香。叶榭软糕始于明万历年间，列入上海市级非遗。",
+    "area": "松江/崇明",
+    "source_url": "https://whlyj.sh.gov.cn/wbzx/20261202/c798791b86a6432b94605ea42f91a84f.html",
+    "source_name": "上海市文化和旅游局",
+    "metadata_json": {}
+  }
+]

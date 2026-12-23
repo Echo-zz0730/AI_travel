@@ -1,0 +1,61 @@
+
+========================================
+ AI伴游 · 验收报告
+ 时间: 2026/12/23 00:38:33
+ Node: v24.11.1
+========================================
+
+[1/5] 三端逻辑一致性
+  [PASS] share/ 与两端 core 一致（12 个文件 × 2 端）
+
+[2/5] 单元测试（node:test）
+  [PASS] 核心单元测试全部通过 — exit=0
+
+[3/5] 启动后端（端口 8891）
+  [PASS] 服务启动并响应 /api/health — engine=rule / offline
+  [PASS] SQLite 自动建表并运行在 WAL 模式 — schema counts={"users":0,"chat_messages":0,"fact_memory":0,"trip_plans":0,"sos_records":0,"poi_knowledge":520}
+  [PASS] 离线知识库自动装载到 poi_knowledge（520 条） — poi_knowledge=520（北京 337 + 二线多城 183）
+  [PASS] 模型健康端点返回 CloudBase 主链/可用模型/最近错误/降级链 — model=unavailable chain=cloudbase-agent→rule provider=cloudbase
+
+[4/5] 接口冒烟
+  [PASS] 对话接口 — intent=plan engine=rule
+  [PASS] 对话记忆抽取 — {"destination":"西安","days":3,"budget":2500,"prefs":["美食"]}
+  [PASS] 对话返回耗时/重试次数/note 字段 — latency=1ms note=未配置模型，已回落本地规则
+  [PASS] 新契约 message/history/memory + personaId=xiaolv 可用 — engine=rule persona=小旅/xiaolv
+  [PASS] 自定义人格 customPersona 字段由服务端 Prompt 接收且不泄露 — persona=阿南 provider=rule
+  [PASS] 空 message 返回 400 校验错误 — {"code":"bad_request","message":"message/messages 不能为空，且至少需要一条用户消息"}
+  [PASS] 行程生成 — 杭州 · 3 天 · 舒适 · 预算 ￥2,000
+  [PASS] 预算分项守恒 — estimated=1242 balance=758
+  [PASS] 离线翻译 — Where is the restroom?
+  [PASS] 求助记录与短信 — channels=4
+  [PASS] Gitee 知识库服务端查询（北京·历史古迹） — rows=41
+  [PASS] Gitee 知识库关键词/溯源可查 — hits=6
+  [PASS] 二线城市 POI 查询含官方扩展元数据 — XM sample={"name":"鼓浪屿风景区","district":"思明区","level":"5A","phone":"0592-2067284"}
+  [PASS] 二线城市知识库按城市查询计数 — {"厦门":20,"济南":83,"贵阳":47,"太原":33}
+  [PASS] 二线城市主题筛选与官方简介关键词命中 — 贵阳自然山水=12 / 济南趵突泉命中=1
+  [PASS] 联网对话/事实自动写入 SQLite — rows=2
+  [PASS] 联网行程快照写入 SQLite — rows=1
+  [PASS] 联网求助记录写入 SQLite — rows=1
+  [PASS] POST /api/sync 批量补传（对话/事实/行程/求助） — {"chatMessages":2,"facts":3,"tripPlans":1,"sosRecords":1}
+  [PASS] 补传数据可回放且未重复 — chat=2 trip=1 sos=1
+  [PASS] 同步幂等：同一 clientId 重放不追加对话 — chat += 0
+  [PASS] health 的 dbInfo 反映 SQLite 实际写入 — {"users":3,"chat_messages":8,"fact_memory":12,"trip_plans":2,"sos_records":2,"poi_knowledge":520}
+  [PASS] Gitee 337 景点接入确定性行程（北京/赏花/登山） — city=beijing spots=慕田峪长城、黄芩仙谷景区、八达岭长城风景名胜区、南宫旅游景区、凤凰岭自然风景区
+  [PASS] 二线城市接入行程（厦门/温泉偏好） — city=xiamen spots=厦门园林植物园、日月谷温泉主题公园、鼓浪屿风景区、惠和石文化园、胡里山炮台
+  [PASS] 其余二线城市行程命中各自 5A/4A 与专题知识（济南/贵阳/太原） — 济南=天下第一泉；贵阳=青岩古镇；太原=汾河公园、晋祠博物馆、晋祠公园
+  [PASS] H5 首页可访问 — bytes=2162 status=200
+  [PASS] 共享逻辑静态映射 — status=200
+
+[5/5] 交付物静态检查
+  [PASS] 小程序页面与配置齐全 — pages=6
+  [PASS] 小程序 TabBar 5 项
+  [PASS] H5 演示文件齐全
+  [PASS] 子系统2 演示端（3 页）检查 — exit=0
+  [PASS] 完整版小程序（6 页）静态检查 — exit=0
+  [PASS] 设计说明书存在 — 972 KB
+  [PASS] 子系统2设计与测试文档存在 — 416 KB
+
+========================================
+ 结果: 40/40 项通过
+ 结论: 全部通过 ✅
+========================================

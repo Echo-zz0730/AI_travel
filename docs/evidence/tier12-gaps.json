@@ -1,0 +1,217 @@
+[
+  {
+    "city": "深圳",
+    "key": "shenzhen",
+    "reason": "empty"
+  },
+  {
+    "city": "广州",
+    "key": "guangzhou",
+    "reason": "empty"
+  },
+  {
+    "city": "成都",
+    "key": "chengdu",
+    "reason": "empty"
+  },
+  {
+    "city": "杭州",
+    "key": "hangzhou",
+    "reason": "empty"
+  },
+  {
+    "city": "重庆",
+    "key": "chongqing",
+    "reason": "empty"
+  },
+  {
+    "city": "武汉",
+    "key": "wuhan",
+    "reason": "empty"
+  },
+  {
+    "city": "苏州",
+    "key": "suzhou",
+    "reason": "empty"
+  },
+  {
+    "city": "西安",
+    "key": "xian",
+    "reason": "empty"
+  },
+  {
+    "city": "南京",
+    "key": "nanjing",
+    "reason": "empty"
+  },
+  {
+    "city": "长沙",
+    "key": "changsha",
+    "reason": "empty"
+  },
+  {
+    "city": "郑州",
+    "key": "zhengzhou",
+    "reason": "empty"
+  },
+  {
+    "city": "天津",
+    "key": "tianjin",
+    "reason": "empty"
+  },
+  {
+    "city": "合肥",
+    "key": "hefei",
+    "reason": "empty"
+  },
+  {
+    "city": "青岛",
+    "key": "qingdao",
+    "reason": "empty"
+  },
+  {
+    "city": "东莞",
+    "key": "dongguan",
+    "reason": "empty"
+  },
+  {
+    "city": "宁波",
+    "key": "ningbo",
+    "reason": "empty"
+  },
+  {
+    "city": "佛山",
+    "key": "foshan",
+    "reason": "empty"
+  },
+  {
+    "city": "无锡",
+    "key": "wuxi",
+    "reason": "empty"
+  },
+  {
+    "city": "沈阳",
+    "key": "shenyang",
+    "reason": "empty"
+  },
+  {
+    "city": "昆明",
+    "key": "kunming",
+    "reason": "empty"
+  },
+  {
+    "city": "福州",
+    "key": "fuzhou",
+    "reason": "empty"
+  },
+  {
+    "city": "温州",
+    "key": "wenzhou",
+    "reason": "empty"
+  },
+  {
+    "city": "石家庄",
+    "key": "shijiazhuang",
+    "reason": "empty"
+  },
+  {
+    "city": "大连",
+    "key": "dalian",
+    "reason": "empty"
+  },
+  {
+    "city": "哈尔滨",
+    "key": "haerbin",
+    "reason": "empty"
+  },
+  {
+    "city": "金华",
+    "key": "jinhua",
+    "reason": "empty"
+  },
+  {
+    "city": "泉州",
+    "key": "quanzhou",
+    "reason": "empty"
+  },
+  {
+    "city": "南宁",
+    "key": "nanning",
+    "reason": "empty"
+  },
+  {
+    "city": "长春",
+    "key": "changchun",
+    "reason": "empty"
+  },
+  {
+    "city": "常州",
+    "key": "changzhou",
+    "reason": "empty"
+  },
+  {
+    "city": "南昌",
+    "key": "nanchang",
+    "reason": "empty"
+  },
+  {
+    "city": "南通",
+    "key": "nantong",
+    "reason": "empty"
+  },
+  {
+    "city": "嘉兴",
+    "key": "jiaxing",
+    "reason": "empty"
+  },
+  {
+    "city": "徐州",
+    "key": "xuzhou",
+    "reason": "empty"
+  },
+  {
+    "city": "惠州",
+    "key": "huizhou",
+    "reason": "empty"
+  },
+  {
+    "city": "烟台",
+    "key": "yantai",
+    "reason": "empty"
+  },
+  {
+    "city": "临沂",
+    "key": "linyi",
+    "reason": "empty"
+  },
+  {
+    "city": "保定",
+    "key": "baoding",
+    "reason": "empty"
+  },
+  {
+    "city": "台州",
+    "key": "taizhou",
+    "reason": "empty"
+  },
+  {
+    "city": "绍兴",
+    "key": "shaoxing",
+    "reason": "empty"
+  },
+  {
+    "city": "珠海",
+    "key": "zhuhai",
+    "reason": "empty"
+  },
+  {
+    "city": "洛阳",
+    "key": "luoyang",
+    "reason": "empty"
+  },
+  {
+    "city": "潍坊",
+    "key": "weifang",
+    "reason": "empty"
+  }
+]

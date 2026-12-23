@@ -1,0 +1,66 @@
+[
+  {
+    "name": "锅包肉",
+    "category": "招牌菜",
+    "summary": "里脊肉挂糊炸至金黄酥脆，裹上酸甜料汁，外酥里嫩、酸甜可口，是吉菜宴席的王牌名菜。",
+    "area": "长春",
+    "source_url": "http://wglj.changchun.gov.cn/sy_44789/hyzx/202602/t20260222_3469488.html",
+    "source_name": "长春市文化广播电视和旅游局"
+  },
+  {
+    "name": "白肉血肠",
+    "category": "招牌菜",
+    "summary": "五花白肉配新鲜血肠，酸菜汤底同煮，蘸蒜泥韭花，鲜香浓郁，是东北过年的仪式性硬菜。",
+    "area": "长春",
+    "source_url": "http://wglj.changchun.gov.cn/sy_44789/hyzx/202602/t20260222_3469488.html",
+    "source_name": "长春市文化广播电视和旅游局"
+  },
+  {
+    "name": "鼎丰真糕点",
+    "category": "非遗食品",
+    "summary": "百年老字号的传统手工糕点，萨其玛、油茶面、无水蜂蜜蛋糕等酥松绵软，是长春人的老味道。",
+    "area": "南关区",
+    "source_url": "https://whhlyt.jl.gov.cn/stdt/202507/t20250711_9278390.html",
+    "source_name": "吉林省文化和旅游厅"
+  },
+  {
+    "name": "酸菜白肉锅",
+    "category": "招牌菜",
+    "summary": "自家腌酸菜配五花肉、血肠入铜锅同煮，酸香醇厚，配韭菜花腐乳，是东北冬日的暖身锅。",
+    "area": "长春",
+    "source_url": "http://wglj.changchun.gov.cn/zjwgl_44812/ysczhyc/202611/t20261120_3526489.html",
+    "source_name": "长春市文化广播电视和旅游局"
+  },
+  {
+    "name": "朝鲜族冷面",
+    "category": "小吃",
+    "summary": "荞麦面配冰镇酸甜汤、牛肉片、煮蛋与辣白菜，爽滑筋道、清凉解腻，是长春盛夏的消暑风味。",
+    "area": "长春",
+    "source_url": "http://wglj.changchun.gov.cn/zjwgl_44812/ysczhyc/202611/t20261120_3526489.html",
+    "source_name": "长春市文化广播电视和旅游局"
+  },
+  {
+    "name": "酱骨头",
+    "category": "招牌菜",
+    "summary": "猪脊骨、棒骨酱卤至红亮酥烂，肉香浓郁，戴手套啃食配米饭，是东北人的硬菜。",
+    "area": "长春",
+    "source_url": "http://wglj.changchun.gov.cn/zjwgl_44812/ysczhyc/202611/t20261120_3526489.html",
+    "source_name": "长春市文化广播电视和旅游局"
+  },
+  {
+    "name": "长春炒粉",
+    "category": "小吃",
+    "summary": "粗米粉配鸡蛋、肉丝、青菜大火快炒，酱香浓郁，是长春街头巷尾常见的小吃。",
+    "area": "长春",
+    "source_url": "http://wglj.changchun.gov.cn/zjwgl_44812/ysczhyc/202611/t20261120_3526489.html",
+    "source_name": "长春市文化广播电视和旅游局"
+  },
+  {
+    "name": "李连贵熏肉大饼",
+    "category": "非遗食品",
+    "summary": "熏肉肥而不腻、大饼外酥里软，饼夹肉配葱酱，是吉林省国家级非遗代表性小吃。",
+    "area": "吉林省（长春市集）",
+    "source_url": "https://whhlyt.jl.gov.cn/stdt/202507/t20250711_9278390.html",
+    "source_name": "吉林省文化和旅游厅"
+  }
+]

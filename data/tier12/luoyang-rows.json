@@ -1,0 +1,690 @@
+{
+  "__source_url": "https://oss.ly.gov.cn/upload-file/files/20261123/5584d9835bac46c8b4f86e0ea750790d.pdf",
+  "__source_name": "洛阳市文化广电和旅游局",
+  "rows": [
+    {
+      "name": "龙门石窟景区",
+      "level": "5A",
+      "district": "洛龙区",
+      "address": "洛阳市洛龙区龙门大道南端",
+      "phone": "65980972",
+      "summary": "",
+      "url": ""
+    },
+    {
+      "name": "老君山景区",
+      "level": "5A",
+      "district": "栾川县",
+      "address": "栾川县栾川乡七里坪村",
+      "phone": "66878888",
+      "summary": "",
+      "url": ""
+    },
+    {
+      "name": "鸡冠洞景区",
+      "level": "5A",
+      "district": "栾川县",
+      "address": "栾川县栾川乡双堂村",
+      "phone": "66890999",
+      "summary": "",
+      "url": ""
+    },
+    {
+      "name": "白云山景区",
+      "level": "5A",
+      "district": "嵩县",
+      "address": "嵩县车村镇铜河村",
+      "phone": "65200100",
+      "summary": "",
+      "url": ""
+    },
+    {
+      "name": "龙潭大峡谷景区",
+      "level": "5A",
+      "district": "新安县",
+      "address": "新安县石井镇龙潭沟村",
+      "phone": "69721188",
+      "summary": "",
+      "url": ""
+    },
+    {
+      "name": "大河荟景区",
+      "level": "4A",
+      "district": "洛龙区",
+      "address": "",
+      "phone": "4000-379800",
+      "summary": "",
+      "url": ""
+    },
+    {
+      "name": "隋唐城遗址植物园",
+      "level": "4A",
+      "district": "洛龙区",
+      "address": "洛阳市洛龙区王城大桥南",
+      "phone": "65917101",
+      "summary": "",
+      "url": ""
+    },
+    {
+      "name": "牡丹阁景区",
+      "level": "4A",
+      "district": "洛龙区",
+      "address": "",
+      "phone": "0379-65998998",
+      "summary": "",
+      "url": ""
+    },
+    {
+      "name": "凤翔温泉",
+      "level": "4A",
+      "district": "洛龙区",
+      "address": "13103798836 洛阳市王城大道南",
+      "phone": "13525484288/",
+      "summary": "",
+      "url": ""
+    },
+    {
+      "name": "关林景区",
+      "level": "4A",
+      "district": "洛龙区",
+      "address": "洛阳市洛龙区关林镇",
+      "phone": "65959407",
+      "summary": "",
+      "url": ""
+    },
+    {
+      "name": "中国国花园",
+      "level": "4A",
+      "district": "洛龙区",
+      "address": "洛阳市龙门大道4号",
+      "phone": "65512634",
+      "summary": "",
+      "url": ""
+    },
+    {
+      "name": "隋唐洛阳城遗址",
+      "level": "4A",
+      "district": "老城区",
+      "address": "中州路与定鼎路交叉口",
+      "phone": "",
+      "summary": "",
+      "url": ""
+    },
+    {
+      "name": "洛邑古城",
+      "level": "4A",
+      "district": "老城区",
+      "address": "九都路新街路口",
+      "phone": "60696969",
+      "summary": "",
+      "url": ""
+    },
+    {
+      "name": "白马寺",
+      "level": "4A",
+      "district": "瀍河区",
+      "address": "洛阳市瀍河区白马寺镇",
+      "phone": "63789090",
+      "summary": "",
+      "url": ""
+    },
+    {
+      "name": "二里头夏都遗址博物馆",
+      "level": "4A",
+      "district": "偃师区",
+      "address": "偃师市翟镇镇",
+      "phone": "65091800",
+      "summary": "",
+      "url": ""
+    },
+    {
+      "name": "万安山山顶公园",
+      "level": "4A",
+      "district": "伊滨区",
+      "address": "",
+      "phone": "0379-63069110",
+      "summary": "",
+      "url": ""
+    },
+    {
+      "name": "洛阳薰衣草庄园",
+      "level": "4A",
+      "district": "伊滨区",
+      "address": "",
+      "phone": "0379-67676692",
+      "summary": "",
+      "url": ""
+    },
+    {
+      "name": "豪泽国际郁金香花海欢乐城",
+      "level": "4A",
+      "district": "伊滨区",
+      "address": "洛阳市伊滨区李村镇",
+      "phone": "67536666",
+      "summary": "",
+      "url": ""
+    },
+    {
+      "name": "小浪底景区",
+      "level": "4A",
+      "district": "孟津区",
+      "address": "",
+      "phone": "13525539184",
+      "summary": "",
+      "url": ""
+    },
+    {
+      "name": "魏坡新序",
+      "level": "4A",
+      "district": "孟津区",
+      "address": "",
+      "phone": "0379-60355666",
+      "summary": "",
+      "url": ""
+    },
+    {
+      "name": "青要山景区",
+      "level": "4A",
+      "district": "新安县",
+      "address": "新安县青要山镇城崖地村",
+      "phone": "67171333",
+      "summary": "",
+      "url": ""
+    },
+    {
+      "name": "黛眉山景区",
+      "level": "4A",
+      "district": "新安县",
+      "address": "新安县石井镇东山底村",
+      "phone": "65082116",
+      "summary": "",
+      "url": ""
+    },
+    {
+      "name": "千唐志斋博物馆",
+      "level": "4A",
+      "district": "新安县",
+      "address": "",
+      "phone": "0379-69729800",
+      "summary": "",
+      "url": ""
+    },
+    {
+      "name": "重渡沟风景区",
+      "level": "4A",
+      "district": "栾川县",
+      "address": "",
+      "phone": "0379-66685666",
+      "summary": "",
+      "url": ""
+    },
+    {
+      "name": "王府竹海景区",
+      "level": "4A",
+      "district": "栾川县",
+      "address": "栾川县狮子庙镇王府沟村",
+      "phone": "67886888",
+      "summary": "",
+      "url": ""
+    },
+    {
+      "name": "伏牛山滑雪场景区",
+      "level": "4A",
+      "district": "栾川县",
+      "address": "栾川县石庙乡杨树坪村",
+      "phone": "66644888",
+      "summary": "",
+      "url": ""
+    },
+    {
+      "name": "养子沟景区",
+      "level": "4A",
+      "district": "栾川县",
+      "address": "栾川县栾川乡养子沟村",
+      "phone": "66838406",
+      "summary": "",
+      "url": ""
+    },
+    {
+      "name": "竹海野生动物园",
+      "level": "4A",
+      "district": "栾川县",
+      "address": "栾川县重渡沟管委会仓房村",
+      "phone": "60896668",
+      "summary": "",
+      "url": ""
+    },
+    {
+      "name": "栾川县蕙兰文化产业园",
+      "level": "4A",
+      "district": "栾川县",
+      "address": "",
+      "phone": "0379-66678123",
+      "summary": "",
+      "url": ""
+    },
+    {
+      "name": "天河大峡谷旅游度假区",
+      "level": "4A",
+      "district": "栾川县",
+      "address": "",
+      "phone": "0379-66631666",
+      "summary": "",
+      "url": ""
+    },
+    {
+      "name": "抱犊寨景区",
+      "level": "4A",
+      "district": "栾川县",
+      "address": "栾川县三川镇大红村",
+      "phone": "66628666",
+      "summary": "",
+      "url": ""
+    },
+    {
+      "name": "天池山景区",
+      "level": "4A",
+      "district": "嵩县",
+      "address": "嵩县德亭镇王莽寨林场",
+      "phone": "13721644289",
+      "summary": "",
+      "url": ""
+    },
+    {
+      "name": "木札岭景区",
+      "level": "4A",
+      "district": "嵩县",
+      "address": "嵩县车村镇龙王村",
+      "phone": "66568585",
+      "summary": "",
+      "url": ""
+    },
+    {
+      "name": "神灵寨风景区",
+      "level": "4A",
+      "district": "洛宁县",
+      "address": "",
+      "phone": "0379-66139887",
+      "summary": "",
+      "url": ""
+    },
+    {
+      "name": "西泰山景区",
+      "level": "4A",
+      "district": "汝阳县",
+      "address": "汝阳县付店镇牌路村",
+      "phone": "68081888",
+      "summary": "",
+      "url": ""
+    },
+    {
+      "name": "恐龙谷漂流景区",
+      "level": "4A",
+      "district": "汝阳县",
+      "address": "汝阳县靳村乡椿树村",
+      "phone": "4000379565",
+      "summary": "",
+      "url": ""
+    },
+    {
+      "name": "花果山国家森林公园",
+      "level": "4A",
+      "district": "宜阳县",
+      "address": "宜阳县花果山乡境内",
+      "phone": "13938821286",
+      "summary": "",
+      "url": ""
+    },
+    {
+      "name": "七彩童话动物王国",
+      "level": "4A",
+      "district": "宜阳县",
+      "address": "",
+      "phone": "0379-60368888",
+      "summary": "",
+      "url": ""
+    },
+    {
+      "name": "二程文化园",
+      "level": "4A",
+      "district": "伊川县",
+      "address": "伊川县城关镇",
+      "phone": "65068116",
+      "summary": "",
+      "url": ""
+    },
+    {
+      "name": "龙凤山景区",
+      "level": "4A",
+      "district": "伊川县",
+      "address": "",
+      "phone": "0379-69528866",
+      "summary": "",
+      "url": ""
+    },
+    {
+      "name": "大宋名相园",
+      "level": "3A",
+      "district": "洛龙区",
+      "address": "",
+      "phone": "13608663986",
+      "summary": "",
+      "url": ""
+    },
+    {
+      "name": "洛阳博物馆",
+      "level": "3A",
+      "district": "洛龙区",
+      "address": "",
+      "phone": "17503793368",
+      "summary": "",
+      "url": ""
+    },
+    {
+      "name": "东方红工业游",
+      "level": "3A",
+      "district": "涧西区",
+      "address": "涧西区建设路与长安路交叉口",
+      "phone": "64971080",
+      "summary": "",
+      "url": ""
+    },
+    {
+      "name": "洛阳市科学技术馆",
+      "level": "3A",
+      "district": "涧西区",
+      "address": "涧西区南昌路5号",
+      "phone": "69978331",
+      "summary": "",
+      "url": ""
+    },
+    {
+      "name": "周王城天子驾六博物馆",
+      "level": "3A",
+      "district": "西工区",
+      "address": "",
+      "phone": "0379-63912399",
+      "summary": "",
+      "url": ""
+    },
+    {
+      "name": "王城公园",
+      "level": "3A",
+      "district": "西工区",
+      "address": "",
+      "phone": "0379-63938545",
+      "summary": "",
+      "url": ""
+    },
+    {
+      "name": "洛阳古墓博物馆",
+      "level": "3A",
+      "district": "老城区",
+      "address": "",
+      "phone": "037962265740",
+      "summary": "",
+      "url": ""
+    },
+    {
+      "name": "洛阳国际牡丹园",
+      "level": "3A",
+      "district": "老城区",
+      "address": "洛阳市机场路1号",
+      "phone": "62306228",
+      "summary": "",
+      "url": ""
+    },
+    {
+      "name": "八路军驻洛办事处纪念馆",
+      "level": "3A",
+      "district": "老城区",
+      "address": "老城区贴廓巷",
+      "phone": "63952409",
+      "summary": "",
+      "url": ""
+    },
+    {
+      "name": "洛城中街",
+      "level": "3A",
+      "district": "瀍河区",
+      "address": "",
+      "phone": "0379-6511511",
+      "summary": "",
+      "url": ""
+    },
+    {
+      "name": "洛阳民俗博物馆",
+      "level": "3A",
+      "district": "瀍河区",
+      "address": "洛阳廛河区新街133号",
+      "phone": "63961077",
+      "summary": "",
+      "url": ""
+    },
+    {
+      "name": "汉光武帝陵",
+      "level": "3A",
+      "district": "孟津区",
+      "address": "孟津县白鹤镇铁谢村",
+      "phone": "67869777",
+      "summary": "",
+      "url": ""
+    },
+    {
+      "name": "王铎故居",
+      "level": "3A",
+      "district": "孟津区",
+      "address": "孟津县会盟镇老城村",
+      "phone": "13783156882",
+      "summary": "",
+      "url": ""
+    },
+    {
+      "name": "牡丹画第一村",
+      "level": "3A",
+      "district": "孟津区",
+      "address": "",
+      "phone": "15670312896",
+      "summary": "",
+      "url": ""
+    },
+    {
+      "name": "西霞院景区",
+      "level": "3A",
+      "district": "孟津区",
+      "address": "",
+      "phone": "13525539184",
+      "summary": "",
+      "url": ""
+    },
+    {
+      "name": "班超纪念馆",
+      "level": "3A",
+      "district": "孟津区",
+      "address": "",
+      "phone": "15194405157",
+      "summary": "",
+      "url": ""
+    },
+    {
+      "name": "孟津科技馆",
+      "level": "3A",
+      "district": "孟津区",
+      "address": "",
+      "phone": "0379-67911988",
+      "summary": "",
+      "url": ""
+    },
+    {
+      "name": "泉舜城市中央休闲购物公园",
+      "level": "3A",
+      "district": "洛龙区",
+      "address": "",
+      "phone": "0379-80862221",
+      "summary": "",
+      "url": ""
+    },
+    {
+      "name": "汉函谷关景区",
+      "level": "3A",
+      "district": "新安县",
+      "address": "",
+      "phone": "0379-65082188",
+      "summary": "",
+      "url": ""
+    },
+    {
+      "name": "洛阳神仙湾景区",
+      "level": "3A",
+      "district": "新安县",
+      "address": "",
+      "phone": "0379-63221111",
+      "summary": "",
+      "url": ""
+    },
+    {
+      "name": "洛阳有生工矿游景区",
+      "level": "3A",
+      "district": "新安县",
+      "address": "",
+      "phone": "0398-5801049",
+      "summary": "",
+      "url": ""
+    },
+    {
+      "name": "卡萨米亚工业旅游景区",
+      "level": "3A",
+      "district": "新安县",
+      "address": "",
+      "phone": "17537919713",
+      "summary": "",
+      "url": ""
+    },
+    {
+      "name": "云岩寺千年银杏林",
+      "level": "3A",
+      "district": "嵩县",
+      "address": "",
+      "phone": "0379-66580066",
+      "summary": "",
+      "url": ""
+    },
+    {
+      "name": "两程故里景区",
+      "level": "3A",
+      "district": "嵩县",
+      "address": "",
+      "phone": "0379-66560988",
+      "summary": "",
+      "url": ""
+    },
+    {
+      "name": "洛阳三彩陶艺村",
+      "level": "3A",
+      "district": "洛宁县",
+      "address": "",
+      "phone": "0379-63008269",
+      "summary": "",
+      "url": ""
+    },
+    {
+      "name": "连宝河大峡谷",
+      "level": "3A",
+      "district": "洛宁县",
+      "address": "洛宁县上戈镇南丈村",
+      "phone": "16638909562",
+      "summary": "",
+      "url": ""
+    },
+    {
+      "name": "天湖奇侠（龙隐景区）",
+      "level": "3A",
+      "district": "汝阳县",
+      "address": "",
+      "phone": "17538881166",
+      "summary": "",
+      "url": ""
+    },
+    {
+      "name": "恐龙国家地质公园",
+      "level": "3A",
+      "district": "汝阳县",
+      "address": "洛阳市汝阳县刘店镇洪岭村",
+      "phone": "68029998",
+      "summary": "",
+      "url": ""
+    },
+    {
+      "name": "灵山风景区",
+      "level": "3A",
+      "district": "宜阳县",
+      "address": "",
+      "phone": "0379-80888034",
+      "summary": "",
+      "url": ""
+    },
+    {
+      "name": "洛驿Z世代",
+      "level": "3A",
+      "district": "宜阳县",
+      "address": "",
+      "phone": "18538850008",
+      "summary": "",
+      "url": ""
+    },
+    {
+      "name": "建业绿色基地",
+      "level": "3A",
+      "district": "伊川县",
+      "address": "",
+      "phone": "15729105069",
+      "summary": "",
+      "url": ""
+    },
+    {
+      "name": "定鼎门遗址博物馆",
+      "level": "2A",
+      "district": "洛龙区",
+      "address": "",
+      "phone": "0379-65989096",
+      "summary": "",
+      "url": ""
+    },
+    {
+      "name": "洛阳龙门海洋馆",
+      "level": "2A",
+      "district": "洛龙区",
+      "address": "",
+      "phone": "0379-65990006",
+      "summary": "",
+      "url": ""
+    },
+    {
+      "name": "偃师博物馆",
+      "level": "2A",
+      "district": "偃师区",
+      "address": "",
+      "phone": "0379-67711935",
+      "summary": "",
+      "url": ""
+    },
+    {
+      "name": "龙马负图寺",
+      "level": "2A",
+      "district": "孟津区",
+      "address": "孟津县会盟镇雷河村",
+      "phone": "67833887",
+      "summary": "",
+      "url": ""
+    },
+    {
+      "name": "嵩县木札岭速龙滑雪场",
+      "level": "2A",
+      "district": "嵩县",
+      "address": "嵩县车村镇龙王村木札岭景区西900米",
+      "phone": "66586688",
+      "summary": "",
+      "url": ""
+    }
+  ]
+}

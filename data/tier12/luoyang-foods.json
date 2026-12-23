@@ -1,0 +1,66 @@
+[
+  {
+    "name": "洛阳水席（真不同洛阳水席制作技艺）",
+    "category": "非遗食品",
+    "summary": "以汤羹为主的传统宴席，二十四道菜行云流水轮番上桌，酸辣鲜香俱全，是洛阳饮食的名片。",
+    "area": "洛阳市",
+    "source_url": "https://www.lylc.gov.cn/2026/12-14/1104913.html",
+    "source_name": "洛阳市老城区人民政府"
+  },
+  {
+    "name": "牡丹燕菜",
+    "category": "招牌菜",
+    "summary": "白萝卜切细丝九蒸九晒，配高汤吊成汤羹，形似牡丹、清鲜爽口，是水席的头道大菜。",
+    "area": "洛阳市",
+    "source_url": "https://wgl.ly.gov.cn/2026/11-25/1100378.html",
+    "source_name": "洛阳市文化广电和旅游局"
+  },
+  {
+    "name": "洛阳牛肉汤",
+    "category": "招牌菜",
+    "summary": "牛骨牛肉熬成浓白汤底，配薄嫩牛肉与油旋饼丝，清晨一碗暖胃舒坦，是洛阳人的早餐标配。",
+    "area": "洛阳市",
+    "source_url": "https://wgl.ly.gov.cn/2026/11-25/1100378.html",
+    "source_name": "洛阳市文化广电和旅游局"
+  },
+  {
+    "name": "洛阳喝汤习俗",
+    "category": "非遗食品",
+    "summary": "从牛肉汤、羊肉汤到驴肉汤、豆腐汤，汤馆遍布街巷，清晨喝汤是洛阳千年的市井民俗。",
+    "area": "洛阳市",
+    "source_url": "https://www.lylc.gov.cn/2026/12-14/1104913.html",
+    "source_name": "洛阳市老城区人民政府"
+  },
+  {
+    "name": "浆面条",
+    "category": "小吃",
+    "summary": "以绿豆酸浆煮面条，配黄豆、芹菜，酸香开胃、软糯顺口，是洛阳独有的家常风味。",
+    "area": "洛阳市",
+    "source_url": "https://www.lylc.gov.cn/2026/12-14/1104913.html",
+    "source_name": "洛阳市老城区人民政府"
+  },
+  {
+    "name": "西工小街锅贴",
+    "category": "小吃",
+    "summary": "皮薄馅足、底面金黄酥脆，配香醋辣椒，是洛阳老字号锅贴制作技艺。",
+    "area": "西工区",
+    "source_url": "https://oss.ly.gov.cn/lyswhgdhlyj/upload/20240909/297ed34a91bc35ac0191d5ef5e760020.pdf",
+    "source_name": "洛阳市文化广电和旅游局"
+  },
+  {
+    "name": "洛宁蒸肉",
+    "category": "小吃",
+    "summary": "粉条配少量肉片蒸制，软糯咸香、粉条比肉更入味，是洛宁的传统名吃。",
+    "area": "洛宁县",
+    "source_url": "https://oss.ly.gov.cn/lyswhgdhlyj/upload/20240909/297ed34a91bc35ac0191d5ef5e760020.pdf",
+    "source_name": "洛阳市文化广电和旅游局"
+  },
+  {
+    "name": "新安烫面角",
+    "category": "小吃",
+    "summary": "用烫面做皮、馅鲜汁多，形如角状蒸制，皮薄馅嫩，是新安的名小吃。",
+    "area": "新安县",
+    "source_url": "https://www.lylc.gov.cn/2026/12-14/1104913.html",
+    "source_name": "洛阳市老城区人民政府"
+  }
+]

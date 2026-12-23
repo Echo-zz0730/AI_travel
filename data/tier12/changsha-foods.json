@@ -1,0 +1,66 @@
+[
+  {
+    "name": "火宫殿臭豆腐",
+    "category": "小吃",
+    "summary": "以特制卤水浸泡再油炸，外焦里嫩，闻着臭、吃着香，是长沙最出名的特色小吃。",
+    "area": "天心区",
+    "source_url": "http://www.hunanfeiyi.cn/CulturalInfo-426-1.html",
+    "source_name": "湖南省非物质文化遗产网"
+  },
+  {
+    "name": "姊妹团子",
+    "category": "小吃",
+    "summary": "一甜一咸、形似姊妹的糯米团子，软糯清香，是火宫殿传统小吃之一。",
+    "area": "天心区",
+    "source_url": "http://www.hunanfeiyi.cn/new-396.html",
+    "source_name": "湖南省非物质文化遗产网"
+  },
+  {
+    "name": "龙脂猪血",
+    "category": "小吃",
+    "summary": "猪血嫩滑如脂，配以鲜香汤汁和辣椒，是火宫殿传统小吃中的一味。",
+    "area": "天心区",
+    "source_url": "http://www.hunanfeiyi.cn/new-396.html",
+    "source_name": "湖南省非物质文化遗产网"
+  },
+  {
+    "name": "八宝果饭",
+    "category": "小吃",
+    "summary": "以糯米配多种果料蒸制，香甜软糯，是火宫殿传统甜点小吃。",
+    "area": "天心区",
+    "source_url": "http://www.hunanfeiyi.cn/new-396.html",
+    "source_name": "湖南省非物质文化遗产网"
+  },
+  {
+    "name": "剁椒鱼头",
+    "category": "招牌菜",
+    "summary": "鱼头铺满发酵剁椒蒸制，色泽红亮、鲜辣开胃，是湘菜头道招牌菜。",
+    "area": "长沙市",
+    "source_url": "https://www.hunan.gov.cn/xxgk/tzgg/swszf/202312/t20231229_32614455.html",
+    "source_name": "湖南省人民政府"
+  },
+  {
+    "name": "浏阳蒸菜",
+    "category": "招牌菜",
+    "summary": "以竹木蒸笼同蒸多样菜肴，原汁原味、少油健康，是“中国蒸菜之乡”的代表风味。",
+    "area": "浏阳市",
+    "source_url": "https://www.hunan.gov.cn/xxgk/tzgg/swszf/202312/t20231229_32614455.html",
+    "source_name": "湖南省人民政府"
+  },
+  {
+    "name": "腊八豆",
+    "category": "非遗食品",
+    "summary": "以黄豆发酵制成，豆香浓郁、咸鲜微辣，是长沙佐餐和调味的传统食品。",
+    "area": "长沙县",
+    "source_url": "https://hunan.gov.cn/hnszf/xxgk/tzgg/swszf/202201/t20220104_21389305.html",
+    "source_name": "湖南省人民政府"
+  },
+  {
+    "name": "浏阳豆豉",
+    "category": "非遗食品",
+    "summary": "以黑豆传统发酵，豉香浓郁，是湘菜提鲜增香的传统调味品。",
+    "area": "浏阳市",
+    "source_url": "https://www.hunan.gov.cn/xxgk/tzgg/swszf/202312/t20231229_32614455.html",
+    "source_name": "湖南省人民政府"
+  }
+]

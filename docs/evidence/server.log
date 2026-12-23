@@ -1,0 +1,11 @@
+
+  AI伴游 · 可交付演示服务已启动
+  本机访问: http://127.0.0.1:8891
+  健康检查: http://127.0.0.1:8891/api/health
+  SQLite: ok（wal，verify-travel.db，离线景点 520 条）
+  模型引擎: 本地规则（未配置 CloudBase Agent，零成本模式）
+  按 Ctrl+C 停止
+
+[ai] {"provider":"rule","model":"rule","latency":1,"retry_count":0,"outcome":"local"}
+[ai] {"provider":"rule","model":"rule","latency":0,"retry_count":0,"outcome":"local"}
+[ai] {"provider":"rule","model":"rule","latency":0,"retry_count":0,"outcome":"local"}

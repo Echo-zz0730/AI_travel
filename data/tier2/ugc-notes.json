@@ -1,0 +1,77 @@
+{
+  "generated_on": "2026-12-20",
+  "platform": "小红书",
+  "usage": "仅通过公开搜索索引读取标题与摘要片段，用于城市级玩法/打卡灵感；未登录、未绕过访问控制、未采集用户身份或全文。所有景点事实、等级、地址与电话仍以官方来源为准。",
+  "notes": [
+    {
+      "id": "xhs-xm-1",
+      "city": "厦门",
+      "title": "2026夏季旅游第一站——厦门",
+      "url": "https://www.xiaohongshu.com/discovery/item/6a01fdd0000000003700dc87",
+      "summary": "笔记摘要提到双子塔观景台、鼓浪屿三丘田码头、环岛路黄昏骑行与曾厝垵夜宵。"
+    },
+    {
+      "id": "xhs-xm-2",
+      "city": "厦门",
+      "title": "厦门三天两夜 CityWalk｜不赶路只漫游",
+      "url": "https://www.xiaohongshu.com/discovery/item/69f06b57000000003601e916",
+      "summary": "笔记摘要提到沙坡尾避风坞、环岛路黄厝到会展中心一段骑行及山海步道。"
+    },
+    {
+      "id": "xhs-xm-3",
+      "city": "厦门",
+      "title": "2026厦门3天2晚保姆级攻略",
+      "url": "https://www.xiaohongshu.com/discovery/item/6a5b2637000000000f005a96",
+      "summary": "摘要提到曾厝垵小吃、沙坡尾旧船厂街区、植物园多肉区和雨林世界。"
+    },
+    {
+      "id": "xhs-jn-1",
+      "city": "济南",
+      "title": "刷爆朋友圈的「泉水专线」被我挖出来了",
+      "url": "https://www.xiaohongshu.com/discovery/item/699d6891000000000a02df17",
+      "summary": "摘要建议早8点前到趵突泉，提及五龙潭等泉水打卡点串联。"
+    },
+    {
+      "id": "xhs-jn-2",
+      "city": "济南",
+      "title": "2026冬天济南一日游必打卡 City walk 路线",
+      "url": "https://www.xiaohongshu.com/discovery/item/697d54e2000000000a03f094",
+      "summary": "摘要路线为趵突泉→芙蓉街→宽厚里→大明湖，强调步行可达。"
+    },
+    {
+      "id": "xhs-jn-3",
+      "city": "济南",
+      "title": "济南旅游全攻略2026",
+      "url": "https://www.xiaohongshu.com/discovery/item/69e710eb000000001f006cbe",
+      "summary": "摘要提到游777路环线串联趵突泉、黑虎泉、大明湖、超然楼。"
+    },
+    {
+      "id": "xhs-gy-1",
+      "city": "贵阳",
+      "title": "贵阳3日躺平版攻略｜主打一个逛吃+出片",
+      "url": "https://www.xiaohongshu.com/discovery/item/6992f8cd000000001503843b",
+      "summary": "摘要提到喷水池、省府北街、圆通街、堰塘街等街区与城市夜景。"
+    },
+    {
+      "id": "xhs-gy-2",
+      "city": "贵阳",
+      "title": "贵阳3天2晚吃喝玩攻略｜不走远路，懒人闭眼抄",
+      "url": "https://www.xiaohongshu.com/discovery/item/69c9164900000000230140ad",
+      "summary": "摘要路线含黔灵山公园、青云市集、甲秀楼、翠微园、民生路。"
+    },
+    {
+      "id": "xhs-ty-1",
+      "city": "太原",
+      "title": "太原 solo 两日游｜从晋祠到柳巷指南",
+      "url": "https://www.xiaohongshu.com/discovery/item/68abda8a000000001d03a953",
+      "summary": "摘要路线含食品街、钟楼街、柳巷、崔家巷、迎泽大桥，适合 Citywalk。"
+    },
+    {
+      "id": "xhs-ty-2",
+      "city": "太原",
+      "title": "太原府城/1日极限打卡",
+      "url": "https://www.xiaohongshu.com/discovery/item/68a69e27000000001b0330b3",
+      "summary": "摘要提到关帝庙、钟楼街、迎泽大街等府城打卡点。"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "checkedAt": "2026-12-23T10:16:53.879Z",
+  "envId": "ai-travel1-d5gofzrwo1310e390",
+  "agentId": "agt-travel-3gy0ujg94aa89970",
+  "apiKeyConfigured": true,
+  "apiKeyLength": 812,
+  "findings": [
+    {
+      "step": "send-message",
+      "httpStatus": 200,
+      "upstreamStatus": "200",
+      "upstreamType": "Tencent-SCF_HTTP",
+      "body": "data: {\"type\":\"RUN_STARTED\",\"threadId\":\"diag-1798021013882\",\"runId\":\"run-1798021013882\"}\n\ndata: {\"type\":\"RUN_ERROR\",\"code\":\"INTERNAL_ERROR\",\"message\":\"403 status code (no body)\"}\n\n"
+    },
+    {
+      "step": "builtin-model",
+      "url": "https://ai-travel1-d5gofzrwo1310e390.api.tcloudbasegateway.com/v1/ai/cloudbase/v1/chat/completions",
+      "httpStatus": 403,
+      "body": "{\"code\":\"AI_MODEL_NOT_SUPPORTED\",\"message\":\"Unsupported model in group cloudbase. For more information, please refer to https://docs.cloudbase.net/error-code/service/AI_MODEL_NOT_SUPPORTED\",\"requestId\":\"1d680e02-6e08-45b5-8d0b-695f68ca2fc1\"}"
+    }
+  ]
+}

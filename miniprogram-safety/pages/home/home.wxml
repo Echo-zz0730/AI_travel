@@ -1,0 +1,66 @@
+<view class="page safety-home">
+  <view style="margin-top:64px;background:#E5484D;color:#FFFFFF;padding:24rpx 32rpx;font-size:30rpx;line-height:1.5;">渲染自检：看到这条红条 = 页面 WXML 正常</view>
+  <view class="hero" style="padding-top:{{statusBarHeight}}px;">
+    <view class="hero-glow"></view>
+    <view class="hero-row">
+      <view class="hero-kicker">SUBSYSTEM 02</view>
+      <view class="hero-title">安全与沟通</view>
+      <view class="hero-sub">翻译 · 紧急求助 · 离线兜底</view>
+    </view>
+    <view class="hero-meta">AI伴游 · 安全与沟通演示端</view>
+  </view>
+
+  <view class="wrap">
+    <view class="card status-card">
+      <view class="row between">
+        <view class="row">
+          <view class="dot {{online ? 'dot-green' : 'dot-red'}}"></view>
+          <text class="strong">{{online ? '服务端已连接' : '离线演示模式'}}</text>
+        </view>
+        <text class="tag {{online ? 'tag-green' : 'tag-gray'}}">{{engineText}}</text>
+      </view>
+      <view class="tiny status-line">{{statusLine}}</view>
+    </view>
+
+    <view class="feature-grid">
+      <view
+        class="feature tap"
+        wx:for="{{features}}"
+        wx:key="key"
+        data-url="{{item.url}}"
+        bindtap="goPage"
+      >
+        <text class="feature-emoji">{{item.emoji}}</text>
+        <view class="feature-title">{{item.title}}</view>
+        <view class="feature-desc">{{item.desc}}</view>
+      </view>
+    </view>
+
+    <view class="row gap actions">
+      <view class="btn btn-ghost tap flex1" bindtap="goTranslate">去翻译</view>
+      <view class="btn btn-red tap flex1" bindtap="goSos">去求助</view>
+    </view>
+
+    <view class="card">
+      <view class="row between">
+        <view class="sub">演示路径</view>
+        <text class="tiny">3 分钟</text>
+      </view>
+      <view class="step" wx:for="{{steps}}" wx:key="*this">
+        <text class="step-no">{{index + 1}}</text>
+        <text class="step-text">{{item}}</text>
+      </view>
+    </view>
+
+    <view class="card">
+      <view class="row between">
+        <view class="sub">模块 2 测试证据</view>
+        <text class="tag tag-green">{{testSummary}}</text>
+      </view>
+      <view class="tiny evidence">TC-P3-01 离线短语 · TC-P3-02 句式翻译 · TC-P4-01 场景电话 · TC-P4-02 短信字段 · TC-P4-03 静默模式 · TC-P4-04 低电量</view>
+      <view class="tiny evidence">复现：node tests/subsystem2.test.js</view>
+    </view>
+
+    <view class="foot tiny">离线可用 · 无需任何 API Key · 断网也能演示</view>
+  </view>
+</view>

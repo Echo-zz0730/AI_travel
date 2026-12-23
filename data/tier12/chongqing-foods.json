@@ -1,0 +1,82 @@
+[
+  {
+    "name": "重庆火锅",
+    "category": "非遗食品",
+    "summary": "起源于码头船工纤夫，以牛油麻辣汤底涮烫毛肚、黄喉、鸭肠等食材，九宫格分格涮煮，麻辣鲜香，是重庆最具代表性的市井味道。2019年列入市级非遗。",
+    "area": "渝中区、九龙坡区、南岸区等",
+    "source_url": "https://cq.gov.cn/zwgk/zfxxgkml/zfgb/2026/d7q/202607/t20260716_15825679.html",
+    "source_name": "重庆市人民政府"
+  },
+  {
+    "name": "重庆小面",
+    "category": "小吃",
+    "summary": "碱水面佐以辣椒、花椒、姜蒜水等十几种调料，麻辣鲜香、油而不腻，是重庆人日常早餐首选。2019年小面制作技艺列入市级非遗。",
+    "area": "万州区、沙坪坝区、九龙坡区等",
+    "source_url": "https://cq.gov.cn/zwgk/zfxxgkml/szfwj/qtgw/201906/t20190628_8614214.html",
+    "source_name": "重庆市人民政府"
+  },
+  {
+    "name": "万州烤鱼",
+    "category": "招牌菜",
+    "summary": "活鱼炭火烤至外焦里嫩，再放入香料汤汁炖煮入味，麻辣浓郁，万州、巫山、巫溪均有传承，已列入市级非遗。",
+    "area": "万州区、巫山县、巫溪县",
+    "source_url": "https://cq.gov.cn/zwgk/zfxxgkml/szfwj/qtgw/201906/t20190628_8614214.html",
+    "source_name": "重庆市人民政府"
+  },
+  {
+    "name": "涪陵榨菜",
+    "category": "非遗食品",
+    "summary": "以青菜头经风干、腌制、压榨而成，脆嫩鲜香，与欧洲酸黄瓜齐名，被誉为世界三大名腌菜之一，2008年列入国家级非遗。",
+    "area": "涪陵区",
+    "source_url": "https://cq.gov.cn/zwgk/zfxxgkml/zdlyxxgk/ggwh/wh/zxdt/202502/t20250211_14293367.html",
+    "source_name": "重庆市人民政府"
+  },
+  {
+    "name": "荣昌卤白鹅",
+    "category": "招牌菜",
+    "summary": "川卤系列传统名菜，卤制工艺讲究，皮香肉嫩、咸鲜入味，是荣昌地方代表性菜肴，2011年制作技艺列入市级非遗。",
+    "area": "荣昌区",
+    "source_url": "https://cq.gov.cn/zwgk/zfxxgkml/zdlyxxgk/ggwh/wh/zxdt/202502/t20250211_14293367.html",
+    "source_name": "重庆市人民政府"
+  },
+  {
+    "name": "丰都麻辣鸡块",
+    "category": "招牌菜",
+    "summary": "讲究三油三重，辣椒重、花椒重、汤卤重，红油香油浓郁，麻辣鲜香、自成一味，2014年制作技艺列入市级非遗。",
+    "area": "丰都县",
+    "source_url": "https://cq.gov.cn/zwgk/zfxxgkml/zdlyxxgk/ggwh/wh/zxdt/202502/t20250211_14293367.html",
+    "source_name": "重庆市人民政府"
+  },
+  {
+    "name": "重庆卤味制作技艺",
+    "category": "非遗食品",
+    "summary": "涵盖卤鹅、卤菜等传统卤制技艺，香料配比讲究、火候把控精到，卤香醇厚，在涪陵、合川等地世代传承。",
+    "area": "涪陵区、合川区",
+    "source_url": "https://cq.gov.cn/zwgk/zfxxgkml/zfgb/2026/d7q/202607/t20260716_15825679.html",
+    "source_name": "重庆市人民政府"
+  },
+  {
+    "name": "渝味腌腊食品制作技艺",
+    "category": "非遗食品",
+    "summary": "腊肉、香肠等腌腊制品经腌制、风干、烟熏等多道工序制成，咸香浓郁、便于保存，体现巴渝传统饮食智慧。",
+    "area": "大渡口区、永川区等",
+    "source_url": "https://cq.gov.cn/zwgk/zfxxgkml/zfgb/2026/d7q/202607/t20260716_15825679.html",
+    "source_name": "重庆市人民政府"
+  },
+  {
+    "name": "江津银丝面制作技艺",
+    "category": "小吃",
+    "summary": "面条细如银丝，口感爽滑筋道，佐料讲究，是江津一带传统面食制作技艺的代表。",
+    "area": "江津区",
+    "source_url": "https://cq.gov.cn/zwgk/zfxxgkml/zfgb/2026/d7q/202607/t20260716_15825679.html",
+    "source_name": "重庆市人民政府"
+  },
+  {
+    "name": "云阳面制作技艺",
+    "category": "小吃",
+    "summary": "云阳传统面条制作技艺，面质筋道、耐煮不浑汤，是重庆小面文化的重要组成部分。",
+    "area": "云阳县",
+    "source_url": "https://cq.gov.cn/zwgk/zfxxgkml/zfgb/2026/d7q/202607/t20260716_15825679.html",
+    "source_name": "重庆市人民政府"
+  }
+]

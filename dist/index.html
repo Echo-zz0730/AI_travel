@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="theme-color" content="#1B1410" />
+<meta name="description" content="AI伴游 · 低成本可执行版 H5 演示站" />
+<title>AI伴游 · H5 演示站</title>
+<link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+<div class="stage">
+  <div class="device" role="application" aria-label="AI伴游 H5 演示">
+    <div class="screen" id="screen" data-route="home">
+      <div class="island" aria-hidden="true"><i class="island-dot"></i></div>
+      <div class="statusbar">
+        <span class="statusbar-time" aria-hidden="true">9:41</span>
+        <span class="statusbar-right">
+          <span class="offline-badge" id="offlineBadge" hidden>离线模式</span>
+          <span class="sb-ico" aria-hidden="true">📶</span>
+          <span class="sb-ico" aria-hidden="true">🔋</span>
+        </span>
+      </div>
+      <main class="view" id="view" role="main"></main>
+      <button class="fab" id="fab" type="button" aria-label="紧急求助">
+        <span class="fab-ico">🆘</span><span class="fab-txt">求助</span>
+      </button>
+      <nav class="tabbar" aria-label="主导航">
+        <button class="tab" type="button" data-route="home"><span class="tab-ico">🏠</span><span class="tab-txt">首页</span></button>
+        <button class="tab" type="button" data-route="chat"><span class="tab-ico">💬</span><span class="tab-txt">陪伴</span></button>
+        <button class="tab" type="button" data-route="trip"><span class="tab-ico">🗺️</span><span class="tab-txt">行程</span></button>
+        <button class="tab" type="button" data-route="translate"><span class="tab-ico">🌐</span><span class="tab-txt">翻译</span></button>
+        <button class="tab" type="button" data-route="profile"><span class="tab-ico">👤</span><span class="tab-txt">我的</span></button>
+      </nav>
+      <div class="toast" id="toast" role="status" aria-live="polite"></div>
+      <div class="overlay-host" id="overlayHost"></div>
+    </div>
+  </div>
+</div>
+<noscript><p class="noscript">需要启用 JavaScript 才能查看演示。</p></noscript>
+<script type="module" src="./app.js"></script>
+</body>
+</html>

@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html>
+<head>
+<!-- 必须，不要动 -->
+<meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
+<meta name="renderer" content="webkit" />
+<!-- 移动端必须、PC端非响应式可以去掉 -->
+<meta name="viewport" content="initial-scale=1, maximum-scale=1, minimum-scale=1, user-scalable=no">
+<!-- SEO用 -->
+ <!-- ---- 二级列表【meta】 -- 标签开始 ---- -->
+      <meta name="SiteName" content="武汉市文化和旅游局">
+<meta name="SiteDomain" content="wlj.wuhan.gov.cn">
+<meta name="SiteIDCode" content="4201000053">
+<meta name="ColumnName" content="A级景区">
+<meta name="ColumnDescription" content="主要用于武汉市文化和旅游局A级景区等信息的发布">
+<meta name="ColumnKeywords" content="武汉,武汉市,文化旅游,文化旅游局,武汉文旅,武汉市文旅,武汉市文化旅游,武汉市文旅局,武汉市文化和旅游局,武汉市文化和旅游局网站,wlj.wuhan.gov.cn,A级景区">
+<meta name="ColumnType" content="办事服务" >
+    <!-- ---- 二级列表【meta】 -- 标签结束 ---- -->
+<title>A级景区-武汉文化和旅游局</title>
+<link rel="shortcut icon" href="../../../material/images/ico.png" />
+<link rel="stylesheet" type="text/css" href="../../../material/css/bootstrap.css" />
+<link rel="stylesheet" type="text/css" href="../../../material/css/common.css" />
+<link rel="stylesheet" type="text/css" href="../../../material/css/ui.css" />
+<link type="text/css" rel="stylesheet" href="../../../material/css/wlj.css" />
+<!-- 兼容低版本IE -->
+<!--[if lt IE 9]>
+<script type="text/javascript" src="../../../material/js/respond.js"></script>
+<script type="text/javascript" src="../../../material/js/html5shiv.js"></script>
+ <![endif]-->
+<script type="text/javascript" src="../../../material/js/jquery_1_12_4.js"></script>
+<script type="text/javascript" src="../../../material/js/common.js"></script>
+ <script src="../../../material/js/jquery.dataTables.min.js"></script>
+<link href="../../../material/css/jquery.dataTables.min.css" rel="stylesheet">
+  <link href="../../../material/css/select.css" rel="stylesheet">
+ 
+</head>
+
+<body>
+<!-- dom -->
+<div class="wrap"> 
+<!-- header 开始 -->
+<div class="header">
+    <div class="ht">
+     <div class="inner clearfix">
+      <p class="fl"> 
+       <script type="text/javaScript">
+         var sysdate = new Date();
+      var year = sysdate.getFullYear();
+      var month = sysdate.getMonth();
+      var date = sysdate.getDate();
+      var day = sysdate.getDay();
+      var week = ['日', '一', '二', '三', '四', '五', '六'];
+      document.write(year + "年" + (month + 1) + "月" + date + "日 星期" + week[day]);
+   </script> 
+      </p>
+      <p class="fr"><a id="wuzhangai" >无障碍</a>|<a><i class="iconfont icon-jyh-wx"></i>微信<span class="qr">
+        <img src="/material/images/wxewm.jpg" alt="" /></span></a>|<a><i class="iconfont icon-jyh-wb"></i>微博<span class="qr">
+            <img src="/material/images/wbewm.png" alt="" /></span></a>|<a><i class="iconfont icon-jyh-sj"></i>手机版<span class="qr">
+                <img src="/material/images/wxewm.png" alt="" /></span></a><!--|<a id="login" style="cursor: pointer;" title="">登录</a>|<a id="zhuce" href="https://oauth.hubei.gov.cn:8443/hbyzw/zwfw/personInfo/personInfoReg.jsp?appCode=hbzfjyhpt" style="cursor: pointer;" title="">注册</a>-->
+                |<a href="http://wlj.wuhan.gov.cn/flzm/zzms/" target="_blank"><i class="iconfont icon-jyh-zzms"></i>长者版</a>
+            </p>
+                
+            </div>
+    </div>
+    <div class="inner clearfix">
+     <h1><a href="http://wlj.wuhan.gov.cn/" class="nt">武汉市文化和旅游局</a></h1>
+     <div class="banner fr">
+      <div class="pic">
+       <div><img src="/material/images/1.png" alt="" /></div>
+       <div><img src="/material/images/2.png" alt="" /></div>
+       <div><img src="/material/images/3.png" alt="" /></div>
+       <div><img src="/material/images/4.png" alt="" /></div>
+       <div><img src="/material/images/5.png" alt="" /></div>
+       <div><img src="/material/images/6.png" alt="" /></div>
+      </div>
+     </div>
+     <div class="search" id="search">
+     <div class="search-btn"></div>
+      <div class="search-box">
+      <select class="" id="choose">
+      <option value="1" >关键词</option>
+      </select>
+       <input type="text" maxlength="20" value="" onclick="if(this.value==''){this.value='';}" placeholder="" id="textfield" />
+       <button onclick="chkSearch()"><span class="iconfont icon-jyh-search"></span>搜 索</button> </div>
+     </div>
+    </div>
+    <div class="nav">
+     <ul>
+      <li id="index"><a href="http://wlj.wuhan.gov.cn/" class="current"><b>首页</b></a></li>
+      <li id="38741"><a href="http://wlj.wuhan.gov.cn/zfxxgk/" class="second"><b>政府信息公开</b></a></li>
+      <li id="12453"><a href="http://wlj.wuhan.gov.cn/hdjl/"><b>互动交流</b></a></li>
+      <li id="12462"><a href="http://zwfw.hubei.gov.cn/s/web/bszn/bmsy.html?department=114201000108896918"><b>办事服务</b></a></li>
+  
+      <li id="25427"><a href="http://wlj.wuhan.gov.cn/whly/"><b>文化旅游</b></a></li>
+      <li id="12487"><a href="http://wlj.wuhan.gov.cn/ztzl_27/"><b>专题专栏</b></a></li>
+      <li><a href="http://data.wuhan.gov.cn/page/data/data_set.html" target="_blank"><b>数据开放</b></a></li>
+  
+     </ul>
+    </div>
+   </div>
+  <script type="text/javascript" src="/material/js/font.js"></script>
+  <link rel="stylesheet" type="text/css" href="/material/indeci/static/css/iconfont.css" />
+  <link rel="stylesheet" type="text/css" href="/material/indeci/static/css/indeci.css" />
+  
+ <!--无障碍浏览代码开始-->
+          <script src="//wza.xinmeinet.cn/front/0569A0E34541AAABA73B8AZZ601C0664" referrerpolicy="origin" async></script>
+   <!--无障碍浏览代码结束-->
+  <script>
+      function chkSearch(){
+          if($('#textfield').val() == '' || $('#textfield').val().length == 0){
+              alert('请输入关键字');
+              return false;
+          }
+   var keywords = encodeURI($('#textfield').val());
+          $url = '/SITE/whs_70/search.html?searchWord='+keywords +'&siteId=15&pageSize=10';
+          window.open($url,'_blank');
+      }
+      $('#textfield').on('keypress',function (event) {
+          if (event.keyCode === 13){
+              chkSearch();
+          }
+      });
+  </script>
+  <style>
+  @media(max-width:768px){
+  .nav li .second{
+     white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+  }
+  }
+  </style>
+ <!-- header 结束 -->
+  <!-- content 开始 -->
+    <div class="content mt20">
+        <!-- part1 -->
+        <div class="grid p1">
+            <!-- 当前位置 开始 -->
+            <div class="where mb20">当前位置：
+                <a href="../../../" target="_self" title="首页" class="CurrChnlCls">首页</a>&gt;<a href="../../" target="_self" title="办事服务" class="CurrChnlCls">办事服务</a>&gt;<a href="../" target="_self" title="文旅名录" class="CurrChnlCls">文旅名录</a>&gt;<a href="./" target="_self" title="A级景区" class="CurrChnlCls">A级景区</a>
+            </div>
+            <!-- 当前位置 结束 -->
+            <div class="list mb20">
+                <div class="container-fulid">
+                    <h4 class="t4"><b>A级景区</b></h4>
+                    <div>
+                        <form class="form-inline">
+                            <div class="form-group">
+                                <label for="exampleInputName2">名称：</label>
+                                <input type="text" class="form-control" id="col1_filter" placeholder="请输入关键字查询" data-column="1" />
+                            </div>
+                        </form>
+                        <hr>
+                        <table id="example" class="display">
+                            <thead>
+                            <tr>
+                                <th>序 号</th>
+                                <th>名 称</th>
+                                <th>等 级</th>
+                                <th>地 址</th>
+                                <th>电 话</th>
+                                <th>经 度</th>
+                                <th>纬 度</th>
+                             </tr>
+                            </thead>
+                        </table>
+                    </div>
+                </div>
+
+
+                <!-- 分页 结束 -->
+            </div>
+        </div>
+        <!-- part1 end -->
+    </div>
+    <!-- content 结束 -->
+ 
+ <!-- footer 开始 -->
+<div class="footer">
+  <div class="links">
+   <ul class="row">
+    <li class="col-md-4"><a href="https://www.mct.gov.cn/" target="_blank">中华人民共和国文化和旅游部</a>
+     <!--<ul>
+     
+     </ul>-->
+    </li>
+    <li class="col-md-4"><a href="http://wlt.hubei.gov.cn/" target="_blank">湖北省文化和旅游厅</a>
+     <!--<ul>
+     
+     </ul>-->
+    </li>
+    <li class="col-md-4"><a href="http://www.wuhan.gov.cn/" target="_blank">武汉市人民政府</a>
+     <!--<ul>
+     
+     </ul>-->
+    </li>
+   </ul>
+  </div>
+  <div class="copyright clearfix">
+   <div class="footer-map p20 bg-blue fl">
+    <p><a onclick="SetHome(this,document.domain)" style=" cursor: pointer;">设为首页</a><a onclick="AddFavorite('我的网站',location.href)" style="cursor: pointer;">加入收藏</a></p>
+    <p><a href="http://wlj.wuhan.gov.cn/flzm/lxwm/" target="_blank">联系我们</a><a href="http://wlj.wuhan.gov.cn/flzm/wzdt/" target="_blank">网站地图</a></p>
+   </div>
+   <div class="p20 bg-blue ml10 fl">
+    <p>主办单位：武汉市文化和旅游局&ensp;联系地址：武汉市江岸区工农兵路125号</p>
+    <p>电话：027-82810057 &ensp;&ensp;&ensp;传真：027-82813136</p>
+    <p>鄂ICP备20001307号-1&ensp;<a href="http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=42010202001009" target="_blank"><img src="/material/images/footer_icp.png" alt="" />&ensp;鄂公网安备42010202001009号</a></p>
+    <p>政府网站标识码：4201000053</p>
+   </div>
+   <div class="bg-blue credit ml10 fl">
+    <a href="https://www.creditchina.gov.cn/" target="_blank"><p>信用中国</p></a>
+    <a href="http://credit.hubei.gov.cn/" target="_blank"><p>信用湖北</p></a>
+    <a href="https://credit.wuhan.gov.cn/index.html?a=1" target="_blank"><p>信用武汉</p></a>
+   </div>
+   <div class="gov"><a href="http://bszs.conac.cn/sitename?method=show&id=55434C77EF596EB1E053012819AC63E1" target="_blank"><img src="http://wlj.wuhan.gov.cn/material/images/red.png" alt="" /></a></div>
+   <div class="jc"><script id="_jiucuo_" sitecode='4201000053' src='https://zfwzgl.www.gov.cn/exposure/jiucuo.js'></script></div>
+  </div>
+ </div>
+<script id="_trs_ta_js" src="//ta.trs.cn/c/js/ta.js?mpid=3406" async="async" defer="defer"></script>
+
+<!--外链跳转-->
+<link type="text/css" rel="stylesheet" href="//wlj.wuhan.gov.cn/material/css/wltz.css" />
+<script type="text/javascript" src="//wlj.wuhan.gov.cn/material/js/bootstrap.min.js"></script>
+<script type="text/javascript" src="//wlj.wuhan.gov.cn/material/js/wltz.js"></script>
+<script type="text/javascript" src="//wlj.wuhan.gov.cn/material/js/ssoAjax.js"></script>
+<div id="myModal" class="modal hide fade" tabindex="-1" role="dialog" aria-labelledby="myModalLabel" aria-hidden="true"  style="height:165px;">
+    <div class="modal-header">
+        <button type="button" class="bootstrap-close" data-dismiss="modal" aria-hidden="true">×</button>
+        <h3 id="myModalLabel">&nbsp;</h3>
+    </div>
+    <div class="modal-body">
+        <p>您访问的链接即将离开“<span id="modalDomainName"></span>”门户网站 是否继续？</p>
+        <input id="modalOuterURL" type="hidden" />
+    </div>
+    <div class="modal-footer">
+        <button class="bootstrap-btn bootstrap-btn-default" data-dismiss="modal" aria-hidden="true">放弃</button>
+        <button class="bootstrap-btn bootstrap-btn-danger" onclick="toRedirect()">继续访问</button>
+    </div>
+</div>
+
+<script>
+//设为首页
+	function SetHome(obj,url){
+	    try{
+	        obj.style.behavior='url(#default#homepage)';
+	        obj.setHomePage(url);
+	    }catch(e){
+	        if(window.netscape){
+	            try{
+	                netscape.security.PrivilegeManager.enablePrivilege("UniversalXPConnect");
+	            }catch(e){
+	                alert("抱歉，此操作被浏览器拒绝！请在浏览器地址栏输入“about:config”并回车然后将[signed.applets.codebase_principal_support]设置为'true'");
+	            }
+	        }else{
+	            alert("抱歉，您所使用的浏览器无法完成此操作。\n\n您需要手动将【"+url+"】设置为首页。");
+	        }
+	    }
+	}
+	 
+	//收藏本站
+	function AddFavorite(title, url) {
+	    try {
+	        window.external.addFavorite(url, title);
+	    }
+	    catch (e) {
+	        try {
+	            window.sidebar.addPanel(title, url, "");
+	        }
+	        catch (e) {
+	            alert("抱歉，您所使用的浏览器无法完成此操作。加入收藏失败，请使用Ctrl+D进行添加");
+	        }
+	    }
+	}
+</script>
+<!--百度统计-->
+<script>
+var _hmt = _hmt || [];
+(function() {
+  var hm = document.createElement("script");
+  hm.src = "https://hm.baidu.com/hm.js?b617b02edb52c82e1b9ec219b74bfc16";
+  var s = document.getElementsByTagName("script")[0]; 
+  s.parentNode.insertBefore(hm, s);
+})();
+</script>
+ <!-- footer 结束 --> 
+</div>
+<!-- dom 结束 --> 
+<!-- js --> 
+<script>
+    $(document).ready(function() {
+        $("#12462").addClass("current").siblings().removeClass("current");
+    });
+</script>
+<!-- Add bdshare -->
+<script>
+   //banner
+   $('.banner').slide({
+       mainCell: ".pic",
+       effect: "fold",
+       interTime: 10000,
+       delayTime: 8000,
+       autoPlay: true, 
+       endFun: function(i) {
+           $(".pic div").eq(i).addClass("current").siblings().removeClass("current");
+       }
+   });
+    var employee = {};
+    employee.property = {
+        version: "v1.0",
+        name: "employee",
+        tableId: "example",
+
+        buttonId: "employeeButtonId",
+        formId: "employeeForm",
+        corporateFormId: "employeeForm",
+        returnStatus: "SUCCESS",
+        returnTitle: "操作成功",
+        statusTitle: "请选择一条数据！",
+        idFailure: "获取id失败",
+        prompt: "提示",
+        pleaseConfirm: "请确认！",
+        wantToDelete: "您确定要删除吗?",
+        sexMan: "男",
+        sexWoman: "女",
+        isTest: "是",
+        noTest: "否",
+        banned: "禁用",
+        enable: "启用"
+    };
+
+    //初始化配置
+
+    employee.gridInit = {
+        searching: true,
+        lengthChange: true,
+        paging: true,
+        scrollCollapse: true,
+        serverSide: false,
+        search: true,
+        processing: true,
+        scrollY: 500,
+        scrollX: "100%",
+        scrollXInner: "100%",
+        scrollCollapse: true,
+        jQueryUI: false,
+        autoWidth: false,
+        autoSearch: false
+    };
+
+    //路径配置
+
+
+    employee.requestUrl = {
+        queryList: "./list.json"              //获取数据的json地址
+    };
+    employee.search = {
+        uuid: ""
+    };
+    employee.status = [
+        //{"searchable": false, "orderable": false, "targets": 0},//第一行不进行排序和搜索
+        // {"targets": [7], "visible": false},    //设置第8列隐藏/显示
+        {defaultContent: '', targets: ['_all']} //所有列设置默认值为空字符串
+    ];
+
+    employee.filed = [
+        //对应的参数值
+        {"data": "ID"},
+        {"data": "MC"},
+        {"data": "DJ"},
+        {"data": "DZ"},
+        {"data": "DH"},
+        {"data": "JD"},
+        {"data": "WD"}
+     
+    ];
+
+    employee.buttons =
+        '<button class="btn btn-default" type="button" id="searchs" style="margin-right:10px;" data-toggle="modal">查询</button>' +
+        '<button class="btn btn-danger" type="button" id="clearSearch" style="margin-right:10px;" data-toggle="modal">重置</button>';
+
+
+    var eloancn = {};
+
+    eloancn.table = {
+        grid: "",
+        statusTitle: "请选择一条数据！"
+    };
+
+    //dataTables方法封装
+
+    function dataTablesInit(elo) {
+
+        eloancn.table.grid = $('#' + elo.property.tableId).DataTable({
+            ordering:  false,
+            ajax: {
+                url: elo.requestUrl.queryList,   //请求后台路径
+
+                error: function (jqXHR, textStatus, errorMsg) {
+                    alert("请求失败");
+                }
+            },
+            "searching": elo.gridInit.searching,//搜索框，默认是开启
+
+            "lengthChange": elo.gridInit.lengthChange,//是否允许用户改变表格每页显示的记录数，默认是开启
+
+            "paging": elo.gridInit.paging,//是否开启本地分页，默认是开启
+
+            "processing": elo.gridInit.processing,//是否显示中文提示
+
+            "scrollCollapse": elo.gridInit.scrollCollapse,  //是否开启DataTables的高度自适应，当数据条数不够分页数据条数的时候，插件高度是否随数据条数而改变
+
+            "serverSide": elo.gridInit.serverSide, //开启服务器模式，默认是关闭
+
+            "scrollY": elo.gridInit.scrollY,//设置高
+
+            "scrollX": elo.gridInit.scrollX,//设置宽度
+
+            "scrollXInner": elo.gridInit.scrollXInner,//设置内宽度
+
+            "scrollCollapse": elo.gridInit.scrollCollapse,//设置折叠
+
+            "jQueryUI": elo.gridInit.jQueryUI,//jquery 风格
+
+            "autoWidth": elo.gridInit.autoWidth, //是否自适应宽度
+
+            "columns": elo.filed,//字段
+
+            "columnDefs": elo.status,//列表状态
+            "language": {
+                "sProcessing": "处理中...",
+                "sLengthMenu": "显示 _MENU_ 项结果",
+                "sZeroRecords": "没有匹配结果",
+                "sInfo": "显示第 _START_ 至 _END_ 项结果，共 _TOTAL_ 项",
+                "sInfoEmpty": "显示第 0 至 0 项结果，共 0 项",
+                "sInfoFiltered": "(由 _MAX_ 项结果过滤)",
+                "sInfoPostFix": "",
+                "sSearch": "搜索:",
+                "sUrl": "",
+                "sEmptyTable": "未搜索到数据",
+                "sLoadingRecords": "载入中...",
+                "sInfoThousands": ",",
+                "oPaginate": {
+                    "sFirst": "首页",
+                    "sPrevious": "上页",
+                    "sNext": "下页",
+                    "sLast": "末页"
+                },
+                "oAria": {
+                    "sSortAscending": ": 以升序排列此列",
+                    "sSortDescending": ": 以降序排列此列"
+                }
+            },
+            "dom": "<'row'<'col-sm-2'l><'#" + elo.property.buttonId + ".col-sm-10'><'col-sm-6'f>r>t<'row'<'col-sm-6'i><'col-sm-6'p>>",
+            "initComplete": function () {
+                $("#" + elo.property.buttonId).append(elo.buttons);
+                if (elo.gridInit.search) {
+                    $search = $("input[type='search']");
+                    //隐藏默认的搜索框
+
+                    $search.parent().hide();
+                }
+
+
+
+
+
+                $("#reload").click(function () {
+                    reload();
+                });
+                $("#searchs").click(function () {
+                    search();
+                });
+                $("#clearSearch").click(function () {
+                    clearSearch("form-controlSearch");
+                });
+            }
+        });
+
+        //错误信息提示
+
+        $.fn.dataTable.ext.errMode = function (s, h, m) {
+            if (h == 1) {
+                alert("连接服务器失败！");
+            } else if (h == 7) {
+                alert("返回数据错误！");
+            }
+        };
+
+        //回调，如果返回的时候有问题提示信息
+
+        eloancn.table.grid.on('xhr.dt', function (e, settings, json, xhr) {
+            console.log("重新加载了数据");
+            console.log(json);
+        });
+
+        //鼠标经过高亮
+
+        var lastIdx = null;
+        eloancn.table.grid.on('mouseover', 'td', function () {
+
+            if (typeof(eloancn.table.grid.cell(this).index()) != "undefined") {
+                var colIdx = eloancn.table.grid.cell(this).index().column;
+                if (colIdx !== lastIdx) {
+                    $(eloancn.table.grid.cells().nodes()).removeClass('highlight');
+                    $(eloancn.table.grid.column(colIdx).nodes()).addClass('highlight');
+                }
+            }
+        });
+
+        eloancn.table.grid.on('mouseleave', function () {
+            $(eloancn.table.grid.cells().nodes()).removeClass('highlight');
+        });
+
+    }
+
+    //按钮搜索方法
+
+    function search() {
+
+        var oSettings = "";
+        $("[data-column]").each(function () {
+            var filedValue = $(this).attr('data-column');
+            if (filedValue != "") {
+                console.log($('#col' + filedValue + '_filter').val());
+                oSettings = eloancn.table.grid.column(filedValue).search(
+                    $('#col' + filedValue + '_filter').val()
+                );
+            }
+        });
+        //搜索的数据一次条件，节省资源
+
+        eloancn.table.grid.draw(oSettings);
+    }
+
+    //搜索
+
+    function filterColumn(i) {
+
+        eloancn.table.grid.column(i).search(
+            $('#col' + i + '_filter').val()
+        ).draw();
+    }
+
+    //清理搜索数据
+
+    function clearSearch(id) {
+
+        $("." + id).each(function () {
+            $(this).val("");
+        });
+        //清空查询条件重新读取数据
+
+        eloancn.table.grid.columns().search("").draw();
+    }
+
+    //刷新页面
+
+    //重新加载数据
+
+    function reload() {
+        eloancn.table.grid.ajax.reload();
+    }
+
+    //销毁table
+
+    function destroyDataTable(tableId) {
+
+        var dttable = $('#' + tableId).DataTable();
+        dttable.destroy();
+    }
+
+
+    $(document).ready(function(){
+        dataTablesInit(employee);
+    });
+</script>
+</body>
+</html>

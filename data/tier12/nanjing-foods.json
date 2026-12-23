@@ -1,0 +1,66 @@
+[
+  {
+    "name": "南京盐水鸭",
+    "category": "招牌菜",
+    "summary": "南京板鸭、盐水鸭制作技艺是省级非遗，恪守“炒盐腌、清卤复”古法，皮白肉嫩、咸香适口，堪称金陵一绝。",
+    "area": "南京市",
+    "source_url": "https://www.nanjing.gov.cn/njxx/202612/t20261223_6073327.html",
+    "source_name": "南京市文化和旅游局"
+  },
+  {
+    "name": "鸭血粉丝汤",
+    "category": "小吃",
+    "summary": "南京标志性小吃，以鸭血、鸭肠、鸭肝配粉丝入鸭汤，汤鲜味浓、爽滑热乎，是金陵街头最抚人心的味道。",
+    "area": "南京市",
+    "source_url": "https://www.nanjing.gov.cn/njxx/202612/t20261223_6073327.html",
+    "source_name": "南京市文化和旅游局"
+  },
+  {
+    "name": "皮肚面",
+    "category": "小吃",
+    "summary": "南京家常面食，皮肚金黄酥松、面条劲道，汤头醇厚，与鸭血粉丝汤、桂花糖芋苗并称“冬日三件套”。",
+    "area": "南京市",
+    "source_url": "https://www.nanjing.gov.cn/njxx/202612/t20261223_6073327.html",
+    "source_name": "南京市文化和旅游局"
+  },
+  {
+    "name": "桂花糖芋苗",
+    "category": "小吃",
+    "summary": "南京传统甜点，芋苗软糯，浇上桂花糖藕粉羹，香甜润滑，是老城南人记忆里的秋日甜香。",
+    "area": "南京市",
+    "source_url": "https://www.nanjing.gov.cn/njxx/202612/t20261223_6073327.html",
+    "source_name": "南京市文化和旅游局"
+  },
+  {
+    "name": "蒋有记牛肉锅贴",
+    "category": "非遗食品",
+    "summary": "秦淮老字号蒋有记的牛肉锅贴，皮薄底脆、肉馅鲜嫩多汁，其小吃制作技艺已列入省级非遗。",
+    "area": "秦淮区",
+    "source_url": "https://www.nanjing.gov.cn/njxx/202612/t20261223_6073327.html",
+    "source_name": "南京市文化和旅游局"
+  },
+  {
+    "name": "绿柳居素食",
+    "category": "非遗食品",
+    "summary": "绿柳居素食烹制技艺是国家级非遗，素什锦、素菜包等“以素托荤”，清鲜淡雅，为南派素食代表。",
+    "area": "南京市",
+    "source_url": "https://www.nanjing.gov.cn/njxx/202612/t20261223_6073327.html",
+    "source_name": "南京市文化和旅游局"
+  },
+  {
+    "name": "京苏大菜",
+    "category": "招牌菜",
+    "summary": "金陵菜代表，兼容官府菜、市肆菜、民间菜等，炖生敲、清炖鸡孚等名菜做工考究、清雅醇和，烹制技艺列入市级非遗。",
+    "area": "南京市",
+    "source_url": "https://wlj.nanjing.gov.cn/zwgk/wwbhml/202301/P020230129531910864718.pdf",
+    "source_name": "南京市人民政府（南京市文化和旅游局）"
+  },
+  {
+    "name": "雨花茶",
+    "category": "非遗食品",
+    "summary": "南京特产绿茶，形似松针、色泽翠绿，冲泡后香气清雅、滋味鲜爽，制作技艺已列入国家级非遗。",
+    "area": "南京市",
+    "source_url": "https://wlj.nanjing.gov.cn/zwgk/wwbhml/202301/P020230129531910864718.pdf",
+    "source_name": "南京市人民政府（南京市文化和旅游局）"
+  }
+]

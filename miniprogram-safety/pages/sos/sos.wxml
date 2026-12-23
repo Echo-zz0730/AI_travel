@@ -1,0 +1,169 @@
+<view class="page sos-page">
+  <view class="sos-hero">
+    <view class="hero-title">紧急求助</view>
+    <view class="hero-sub">长按 1.5 秒发起求助</view>
+
+    <view class="press-wrap">
+      <view class="press-ring {{pressing ? 'ring-on' : ''}}">
+        <view
+          class="press-progress"
+          style="opacity:{{pressProgress / 100}};"
+        ></view>
+        <view
+          class="press-btn {{pressing ? 'press-on' : ''}}"
+          bindtouchstart="onPressStart"
+          bindtouchend="onPressEnd"
+          bindtouchcancel="onPressEnd"
+        >
+          <text class="press-emoji">🆘</text>
+          <text class="press-text">{{pressing ? '继续按住' : '按住'}}</text>
+        </view>
+      </view>
+      <view class="press-hint">{{pressing ? '别松手，马上就好' : '按住不放，1.5 秒后进入 5 秒倒计时'}}</view>
+    </view>
+  </view>
+
+  <view class="wrap">
+    <view class="card">
+      <view class="row between">
+        <view class="sub">场景</view>
+        <text wx:if="{{offline}}" class="offline-tag">离线模式</text>
+      </view>
+      <view class="chips">
+        <view
+          wx:for="{{scenarios}}"
+          wx:key="key"
+          class="chip tap {{activeScenario === item.key ? 'chip-on' : ''}}"
+          data-key="{{item.key}}"
+          bindtap="onScenario"
+        >{{item.emoji}} {{item.label}}</view>
+      </view>
+    </view>
+
+    <view class="card row between silent-card">
+      <view class="silent-main">
+        <view class="sub">网络检测</view>
+        <view class="tiny">开启后求助过程不发声，屏幕显示伪装为网络检测</view>
+      </view>
+      <switch checked="{{silent}}" color="#FF6B4A" bindchange="onSilent" />
+    </view>
+
+    <block wx:if="{{hasResult}}">
+      <view class="card">
+        <view class="row between">
+          <view class="res-title">求助已生成</view>
+          <text class="tag tag-green">本地已留痕</text>
+        </view>
+        <view class="tiny res-sub">{{result.timeText}} · {{result.scenarioLabel}}</view>
+
+        <view class="info-grid">
+          <view class="info">
+            <text class="ik">📍 地址</text>
+            <text class="iv">{{result.addressText}}</text>
+          </view>
+          <view class="info">
+            <text class="ik">坐标</text>
+            <text class="iv">{{result.coordText}}</text>
+          </view>
+          <view class="info">
+            <text class="ik">🔋 电量</text>
+            <text class="iv">{{result.batteryText}}</text>
+          </view>
+          <view class="info">
+            <text class="ik">📶 网络</text>
+            <text class="iv">{{result.networkText}}</text>
+          </view>
+        </view>
+
+        <view wx:if="{{manualOpen}}" class="locate-warn">
+          <view class="warn-text">{{locateFailed ? '定位不可用，请手动填写地址（会写进短信）' : '再补一个更准的地址（可选）'}}</view>
+          <view class="manual-row">
+            <input
+              class="manual-input"
+              value="{{manualAddress}}"
+              placeholder="例如：杭州市西湖区断桥残雪东侧"
+              placeholder-class="ph"
+              bindinput="onManualAddress"
+            />
+            <view class="manual-btn tap" bindtap="regenerate">重新生成</view>
+          </view>
+        </view>
+      </view>
+
+      <view class="card">
+        <view class="row between">
+          <view class="sub">短信预览</view>
+          <text class="copy tap" bindtap="copySms">复制短信</text>
+        </view>
+        <view class="sms-block">{{result.previewText}}</view>
+        <view wx:if="{{silent}}" class="tiny silent-note">静默模式：屏幕只显示「网络检测中，请稍候…」</view>
+      </view>
+
+      <view class="card">
+        <view class="sub">发送渠道</view>
+        <view wx:for="{{result.channels}}" wx:key="key" class="ch-row">
+          <text class="ch-emoji">{{item.emoji}}</text>
+          <view class="ch-main">
+            <view class="ch-name">{{item.name}}</view>
+            <view class="tiny">{{item.target}}</view>
+          </view>
+          <text class="ch-status {{item.blocked ? 'ch-blocked' : ''}}">{{item.statusText}}</text>
+        </view>
+        <view wx:if="{{postState}}" class="tiny post-state">{{postState}}</view>
+      </view>
+
+      <view class="card">
+        <view class="sub">一键拨号</view>
+        <view class="call-row">
+          <view class="call-btn tap" bindtap="callEmergency">📞 {{result.callNumber}}</view>
+          <view class="call-btn tap" bindtap="callContact">👤 紧急联系人</view>
+        </view>
+        <view class="tiny call-hint">{{result.contactHint}}</view>
+        <view class="hot-row">
+          <view
+            wx:for="{{hotlines}}"
+            wx:key="key"
+            class="hot tap"
+            data-number="{{item.number}}"
+            bindtap="dialHotline"
+          >{{item.label}} {{item.number}}</view>
+        </view>
+      </view>
+
+      <view class="card">
+        <view class="sub">安全清单</view>
+        <view wx:for="{{result.checklist}}" wx:key="*this" class="check-item">· {{item}}</view>
+      </view>
+
+      <view class="reset tap" bindtap="resetResult">结束这次求助</view>
+    </block>
+
+    <view wx:else class="card">
+      <view class="empty">
+        <text class="empty-emoji">🛟</text>
+        <view class="strong">还没有发起过求助</view>
+        <view class="tiny">按住上面的红色按钮，先选好场景更准确</view>
+      </view>
+    </view>
+  </view>
+
+  <view wx:if="{{counting}}" class="cd-mask">
+    <view class="cd-inner">
+      <view class="cd-label">求助将在</view>
+      <view class="cd-num">{{countdown}}</view>
+      <view class="cd-unit">秒后发出</view>
+      <view class="cd-actions">
+        <view class="cd-cancel tap" bindtap="cancelCountdown">取消</view>
+        <view class="cd-send tap" bindtap="sendNow">立即发送</view>
+      </view>
+      <view class="cd-tip">5 秒内可随时取消，避免误触</view>
+    </view>
+  </view>
+
+  <view wx:if="{{sending}}" class="cd-mask">
+    <view class="cd-inner">
+      <view class="cd-label">正在发出求助</view>
+      <view class="cd-unit">读取位置与设备状态…</view>
+    </view>
+  </view>
+</view>

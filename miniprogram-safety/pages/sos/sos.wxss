@@ -1,0 +1,419 @@
+/* 紧急求助页 */
+.sos-page {
+  background: #F7F4F0;
+  padding-bottom: 64rpx;
+}
+
+.sos-hero {
+  background: linear-gradient(135deg, #F2543A 0%, #E5484D 60%, #C9353A 100%);
+  padding: 32rpx 32rpx 56rpx;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.hero-title {
+  font-size: 40rpx;
+  font-weight: 700;
+  color: #FFFFFF;
+}
+
+.hero-sub {
+  margin-top: 8rpx;
+  font-size: 24rpx;
+  color: rgba(255, 255, 255, 0.82);
+}
+
+.press-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 36rpx;
+}
+
+.press-ring {
+  position: relative;
+  width: 300rpx;
+  height: 300rpx;
+  border-radius: 50%;
+  padding: 12rpx;
+  background: rgba(255, 255, 255, 0.12);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 16rpx 48rpx rgba(0, 0, 0, 0.18);
+}
+
+.ring-on {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.press-progress {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 300rpx;
+  height: 300rpx;
+  border-radius: 50%;
+  background: #FFFFFF;
+  opacity: 0;
+}
+
+.press-btn {
+  position: relative;
+  z-index: 2;
+  width: 264rpx;
+  height: 264rpx;
+  border-radius: 50%;
+  background: #FFFFFF;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  transition: transform 120ms ease;
+}
+
+.press-on {
+  transform: scale(0.97);
+  background: #FFF3EF;
+}
+
+.press-emoji {
+  font-size: 64rpx;
+  line-height: 1.1;
+}
+
+.press-text {
+  margin-top: 8rpx;
+  font-size: 28rpx;
+  font-weight: 700;
+  color: #E5484D;
+}
+
+.press-hint {
+  margin-top: 24rpx;
+  font-size: 22rpx;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.wrap {
+  padding: 24rpx 32rpx 0;
+  margin-top: -24rpx;
+}
+
+.chips {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  margin-top: 16rpx;
+}
+
+.chip {
+  padding: 10rpx 22rpx;
+  margin: 0 16rpx 16rpx 0;
+  border-radius: 999rpx;
+  background: rgba(42, 31, 26, 0.05);
+  color: #2A1F1A;
+  font-size: 24rpx;
+}
+
+.chip-on {
+  background: rgba(229, 72, 77, 0.12);
+  color: #E5484D;
+  font-weight: 600;
+}
+
+.silent-card {
+  align-items: flex-start;
+}
+
+.silent-main {
+  flex: 1;
+  min-width: 0;
+  padding-right: 20rpx;
+}
+
+.res-title {
+  font-size: 34rpx;
+  font-weight: 700;
+}
+
+.res-sub {
+  margin-top: 6rpx;
+}
+
+.info-grid {
+  margin-top: 20rpx;
+  padding-top: 16rpx;
+  border-top: 1rpx solid rgba(42, 31, 26, 0.08);
+}
+
+.info {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  padding: 8rpx 0;
+}
+
+.ik {
+  width: 130rpx;
+  flex: none;
+  font-size: 24rpx;
+  color: #8A8078;
+}
+
+.iv {
+  flex: 1;
+  min-width: 0;
+  font-size: 26rpx;
+  word-break: break-all;
+}
+
+.locate-warn {
+  margin-top: 16rpx;
+  padding: 20rpx;
+  border-radius: 24rpx;
+  background: rgba(229, 72, 77, 0.06);
+}
+
+.warn-text {
+  font-size: 24rpx;
+  color: #E5484D;
+}
+
+.manual-row {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  margin-top: 16rpx;
+}
+
+.manual-input {
+  flex: 1;
+  min-width: 0;
+  height: 72rpx;
+  padding: 0 20rpx;
+  border-radius: 999rpx;
+  background: #FFFFFF;
+  font-size: 26rpx;
+}
+
+.ph {
+  color: #B8AEA6;
+  font-size: 24rpx;
+}
+
+.manual-btn {
+  flex: none;
+  margin-left: 16rpx;
+  height: 72rpx;
+  padding: 0 24rpx;
+  border-radius: 999rpx;
+  background: #E5484D;
+  color: #FFFFFF;
+  font-size: 26rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.copy {
+  font-size: 24rpx;
+  color: #E8552F;
+  font-weight: 600;
+}
+
+.sms-block {
+  margin-top: 16rpx;
+  padding: 24rpx;
+  border-radius: 24rpx;
+  background: #F7F4F0;
+  font-family: "SF Mono", Menlo, Consolas, monospace;
+  font-size: 24rpx;
+  line-height: 1.7;
+  color: #2A1F1A;
+  white-space: pre-wrap;
+  word-break: break-all;
+}
+
+.silent-note {
+  margin-top: 12rpx;
+}
+
+.ch-row {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  padding: 16rpx 0;
+  border-bottom: 1rpx solid rgba(42, 31, 26, 0.08);
+}
+
+.ch-row:last-child {
+  border-bottom: none;
+}
+
+.ch-emoji {
+  width: 44rpx;
+  flex: none;
+  font-size: 28rpx;
+}
+
+.ch-main {
+  flex: 1;
+  min-width: 0;
+}
+
+.ch-name {
+  font-size: 26rpx;
+}
+
+.ch-status {
+  flex: none;
+  margin-left: 16rpx;
+  font-size: 22rpx;
+  color: #12A47A;
+}
+
+.ch-blocked {
+  color: #B8AEA6;
+}
+
+.post-state {
+  margin-top: 12rpx;
+}
+
+.call-row {
+  display: flex;
+  flex-direction: row;
+  margin-top: 20rpx;
+}
+
+.call-btn {
+  flex: 1;
+  height: 88rpx;
+  border-radius: 999rpx;
+  background: #E5484D;
+  color: #FFFFFF;
+  font-size: 28rpx;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.call-btn + .call-btn {
+  margin-left: 20rpx;
+  background: rgba(229, 72, 77, 0.1);
+  color: #E5484D;
+}
+
+.call-hint {
+  margin-top: 12rpx;
+}
+
+.hot-row {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  margin-top: 16rpx;
+}
+
+.hot {
+  padding: 10rpx 22rpx;
+  margin: 0 16rpx 12rpx 0;
+  border-radius: 999rpx;
+  background: rgba(42, 31, 26, 0.05);
+  font-size: 24rpx;
+  color: #2A1F1A;
+}
+
+.check-item {
+  font-size: 26rpx;
+  line-height: 1.7;
+  color: #2A1F1A;
+}
+
+.reset {
+  margin-top: 32rpx;
+  text-align: center;
+  font-size: 26rpx;
+  color: #8A8078;
+}
+
+.cd-mask {
+  position: fixed;
+  left: 0;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(42, 31, 26, 0.82);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 200;
+}
+
+.cd-inner {
+  width: 560rpx;
+  padding: 48rpx 40rpx;
+  border-radius: 40rpx;
+  background: #FFFFFF;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  animation: popIn 200ms ease-out;
+}
+
+.cd-label {
+  font-size: 26rpx;
+  color: #8A8078;
+}
+
+.cd-num {
+  font-size: 140rpx;
+  font-weight: 700;
+  color: #E5484D;
+  line-height: 1.1;
+  margin: 8rpx 0;
+}
+
+.cd-unit {
+  font-size: 26rpx;
+  color: #8A8078;
+}
+
+.cd-actions {
+  display: flex;
+  flex-direction: row;
+  width: 100%;
+  margin-top: 40rpx;
+}
+
+.cd-cancel,
+.cd-send {
+  flex: 1;
+  height: 88rpx;
+  border-radius: 999rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28rpx;
+  font-weight: 600;
+}
+
+.cd-cancel {
+  background: rgba(42, 31, 26, 0.06);
+  color: #2A1F1A;
+}
+
+.cd-send {
+  margin-left: 20rpx;
+  background: #E5484D;
+  color: #FFFFFF;
+}
+
+.cd-tip {
+  margin-top: 20rpx;
+  font-size: 22rpx;
+  color: #B8AEA6;
+}

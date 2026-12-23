@@ -1,0 +1,66 @@
+[
+  {
+    "name": "南宁老友粉",
+    "category": "小吃",
+    "summary": "以酸笋、豆豉、蒜末、辣椒猛火爆香，加高汤与牛肉末煮成酸辣鲜香的汤粉，是南宁传统小吃的金字招牌。",
+    "area": "南宁市区",
+    "source_url": "https://wgl.nanning.gov.cn/gzdt/t6503592.html",
+    "source_name": "南宁市文化广电和旅游局"
+  },
+  {
+    "name": "武鸣柠檬鸭",
+    "category": "招牌菜",
+    "summary": "土鸭配酸藠头、酸柠檬、酸姜爆炒，酸香开胃、微辣下饭，是南宁武鸣一带的经典名菜。",
+    "area": "武鸣区",
+    "source_url": "https://wgl.nanning.gov.cn/gzcy/zxtadf/t4850944.html",
+    "source_name": "南宁市文化广电和旅游局"
+  },
+  {
+    "name": "生榨米粉",
+    "category": "小吃",
+    "summary": "大米经自然发酵后现榨现煮，粉条爽滑微酸，配碎肉、酸笋、紫苏，是水街世代传承的风味。",
+    "area": "西乡塘区水街",
+    "source_url": "https://wgl.nanning.gov.cn/gzcy/zxtadf/t299183.html",
+    "source_name": "南宁市文化新闻出版广电局"
+  },
+  {
+    "name": "横县鱼生",
+    "category": "招牌菜",
+    "summary": "鲜活鱼切薄如蝉翼，配鱼腥草、柠檬、紫苏等二十余种配料与酱汁拌食，鲜嫩爽口，是横州待客的最高规格。",
+    "area": "横州市",
+    "source_url": "https://www.nanning.gov.cn/zwgk/fdzdgknr/shgysyjslyxxgk/ggwhty/ggwhtyfw/t5981015.html",
+    "source_name": "南宁市文化广电和旅游局"
+  },
+  {
+    "name": "壮族五色糯米饭",
+    "category": "小吃",
+    "summary": "以红蓝草、黄姜等天然植物汁液浸泡糯米蒸成黑红黄白紫五色，清香软糯，寓意五谷丰登。",
+    "area": "武鸣区",
+    "source_url": "https://www.nanning.gov.cn/zwgk/fdzdgknr/shgysyjslyxxgk/ggwhty/ggwhtyfw/t5981015.html",
+    "source_name": "南宁市文化广电和旅游局"
+  },
+  {
+    "name": "宾阳酸粉",
+    "category": "小吃",
+    "summary": "手工蒸粉配炸波肉、烧肠、牛巴与酸黄瓜，浇酸甜卤汁，爽滑开胃，是宾阳的特色小吃。",
+    "area": "宾阳县",
+    "source_url": "https://wgl.nanning.gov.cn/gzcy/zxtadf/t299183.html",
+    "source_name": "南宁市文化新闻出版广电局"
+  },
+  {
+    "name": "横县大粽",
+    "category": "小吃",
+    "summary": "以糯米、绿豆、猪肉为馅，体大丰腴，蒸煮七八小时，味香鲜美，是横州春节必备的节令食品。",
+    "area": "横州市",
+    "source_url": "https://www.nanning.gov.cn/zwgk/fdzdgknr/shgysyjslyxxgk/ggwhty/ggwhtyfw/t5981015.html",
+    "source_name": "南宁市文化广电和旅游局"
+  },
+  {
+    "name": "横县茉莉花茶",
+    "category": "招牌菜",
+    "summary": "以茉莉鲜花与绿茶多次窨制，花香鲜灵、茶味醇爽，是横州“中国茉莉之乡”的代表名产。",
+    "area": "横州市",
+    "source_url": "https://wgl.nanning.gov.cn/gzcy/zxtadf/t4850944.html",
+    "source_name": "南宁市文化广电和旅游局"
+  }
+]

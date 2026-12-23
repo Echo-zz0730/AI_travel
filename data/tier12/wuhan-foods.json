@@ -1,0 +1,82 @@
+[
+  {
+    "name": "蔡林记热干面",
+    "category": "小吃",
+    "summary": "碱水面条焯煮后拌以芝麻酱、香油与萝卜丁，面条筋道、酱香浓郁，是武汉人“过早”的首选。",
+    "area": "江汉区",
+    "source_url": "https://wlj.wuhan.gov.cn/zfxxgk/fdzdgknr/qtzdgknr/jytabl/sjytabl2020/202409/t20240930_2462870.shtml",
+    "source_name": "武汉市文化和旅游局"
+  },
+  {
+    "name": "老通城豆皮",
+    "category": "小吃",
+    "summary": "糯米加蛋皮煎制，配以肉丁、香菇、笋丁，外脆内糯、咸香适口，是武汉过早的经典。",
+    "area": "江岸区",
+    "source_url": "https://wlj.wuhan.gov.cn/zfxxgk/fdzdgknr/qtzdgknr/jytabl/sjytabl2020/202409/t20240930_2462870.shtml",
+    "source_name": "武汉市文化和旅游局"
+  },
+  {
+    "name": "武昌鱼",
+    "category": "招牌菜",
+    "summary": "以清蒸或红烧烹制，肉质细嫩鲜美，是湖北楚菜的招牌江鲜。",
+    "area": "硚口区",
+    "source_url": "https://wlj.wuhan.gov.cn/zfxxgk/fdzdgknr/qtzdgknr/jytabl/sjytabl2020/202409/t20240930_2462870.shtml",
+    "source_name": "武汉市文化和旅游局"
+  },
+  {
+    "name": "武汉煨汤",
+    "category": "招牌菜",
+    "summary": "用土铫子慢火煨炖排骨藕汤等，汤色浓白、藕糯肉烂，是武汉家常滋补汤品。",
+    "area": "江汉区",
+    "source_url": "https://wlj.wuhan.gov.cn/zfxxgk/fdzdgknr/qtzdgknr/jytabl/sjytabl2020/202409/t20240930_2462870.shtml",
+    "source_name": "武汉市文化和旅游局"
+  },
+  {
+    "name": "四季美汤包",
+    "category": "小吃",
+    "summary": "皮薄、汤多、馅鲜，先吸汤汁再食，是武汉著名的小笼汤包。",
+    "area": "江岸区",
+    "source_url": "http://hbwmw.gov.cn/zbhb/202006/t20200615_161043.shtml",
+    "source_name": "湖北文明网"
+  },
+  {
+    "name": "面窝",
+    "category": "小吃",
+    "summary": "米浆炸成的环形小食，外酥内软、葱香咸鲜，是武汉过早的常见配角。",
+    "area": "武昌区",
+    "source_url": "http://hbwmw.gov.cn/zbhb/202006/t20200615_161043.shtml",
+    "source_name": "湖北文明网"
+  },
+  {
+    "name": "五芳斋汤圆",
+    "category": "小吃",
+    "summary": "以芝麻、豆沙等为馅，软糯香甜，是武汉传统节令点心。",
+    "area": "江岸区",
+    "source_url": "http://hbwmw.gov.cn/zbhb/202006/t20200615_161043.shtml",
+    "source_name": "湖北文明网"
+  },
+  {
+    "name": "黄陂三鲜",
+    "category": "招牌菜",
+    "summary": "以鱼丸、肉丸、肉糕合烹，鲜嫩爽口，是黄陂宴席的传统名菜。",
+    "area": "黄陂区",
+    "source_url": "http://hbwmw.gov.cn/zbhb/202006/t20200615_161043.shtml",
+    "source_name": "湖北文明网"
+  },
+  {
+    "name": "汪玉霞传统糕点",
+    "category": "非遗食品",
+    "summary": "传统汉味点心，做工考究、口味甜香，是老武汉记忆中的糕饼味道。",
+    "area": "武汉市",
+    "source_url": "https://wlj.wuhan.gov.cn/zfxxgk/fdzdgknr/qtzdgknr/jytabl/sjytabl2020/202409/t20240930_2462870.shtml",
+    "source_name": "武汉市文化和旅游局"
+  },
+  {
+    "name": "扬子江传统糕点",
+    "category": "非遗食品",
+    "summary": "以绿豆冰糕等为代表的传统糕点，甜而不腻，是武汉非遗老字号点心。",
+    "area": "武汉市",
+    "source_url": "https://wlj.wuhan.gov.cn/zfxxgk/fdzdgknr/qtzdgknr/jytabl/sjytabl2020/202409/t20240930_2462870.shtml",
+    "source_name": "武汉市文化和旅游局"
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "name": "西湖醋鱼",
+    "category": "招牌菜",
+    "summary": "杭州传统名菜，以草鱼为主料，色泽红亮、酸甜清香、带蟹味，相传为宋代宋五嫂创制。",
+    "area": "杭州",
+    "source_url": "https://wgly.hangzhou.gov.cn/art/2024/3/6/art_1229733901_58953546.html",
+    "source_name": "杭州市文化广电旅游局"
+  },
+  {
+    "name": "东坡肉",
+    "category": "招牌菜",
+    "summary": "杭州传统名菜，半肥半瘦猪肉焖制而成，色如玛瑙、红亮油润，软而不烂、肥而不腻。",
+    "area": "杭州",
+    "source_url": "https://wgly.hangzhou.gov.cn/art/2024/3/6/art_1229733901_58953546.html",
+    "source_name": "杭州市文化广电旅游局"
+  },
+  {
+    "name": "龙井虾仁",
+    "category": "招牌菜",
+    "summary": "杭州传统名菜，龙井茶与虾仁相配，虾白玉嫩、茶香清雅，鲜中带香、回味悠长。",
+    "area": "杭州",
+    "source_url": "https://wgly.hangzhou.gov.cn/art/2024/3/6/art_1229733901_58953546.html",
+    "source_name": "杭州市文化广电旅游局"
+  },
+  {
+    "name": "叫化童鸡",
+    "category": "招牌菜",
+    "summary": "杭州名菜，鸡腹填馅后以荷叶包裹、外糊酒坛泥煨烤，肉酥离骨、香气四溢。",
+    "area": "杭州",
+    "source_url": "https://wgly.hangzhou.gov.cn/art/2024/3/6/art_1229733901_58953546.html",
+    "source_name": "杭州市文化广电旅游局"
+  },
+  {
+    "name": "片儿川",
+    "category": "小吃",
+    "summary": "杭州传统面食，以雪菜、笋片、瘦肉作浇头，汤鲜面滑，是市井早点的代表。",
+    "area": "杭州",
+    "source_url": "https://wgly.hangzhou.gov.cn/art/2024/3/8/art_1229733791_58953989.html",
+    "source_name": "杭州市文化广电旅游局"
+  },
+  {
+    "name": "西湖龙井茶",
+    "category": "非遗食品",
+    "summary": "国家级非遗绿茶制作技艺，全手工炒制，色绿、香郁、味甘、形美，中国传统制茶技艺重要组成。",
+    "area": "杭州",
+    "source_url": "https://www.ihchina.cn/file2_detail/26231.html",
+    "source_name": "中国非物质文化遗产网（文化和旅游部）"
+  },
+  {
+    "name": "三家村藕粉",
+    "category": "非遗食品",
+    "summary": "省级非遗，余杭传统藕粉制作，质地细腻、清香爽滑，江南传统滋养小吃。",
+    "area": "杭州",
+    "source_url": "https://www.zj.gov.cn/zfxxgkold/170111114621749.pdf",
+    "source_name": "浙江省人民政府"
+  },
+  {
+    "name": "万隆腌腊食品（杭州酱鸭）",
+    "category": "非遗食品",
+    "summary": "省级非遗万隆腌腊食品制作技艺，酱香浓郁、肉质紧实，杭州传统年节风味。",
+    "area": "杭州",
+    "source_url": "https://www.zj.gov.cn/zfxxgkold/170111114621749.pdf",
+    "source_name": "浙江省人民政府"
+  },
+  {
+    "name": "临安山核桃",
+    "category": "非遗食品",
+    "summary": "省级非遗山核桃加工技艺，临安山区特色坚果，香脆可口、回味悠长。",
+    "area": "杭州",
+    "source_url": "https://www.zj.gov.cn/art/2023/1/30/art_1229019364_2455818.html",
+    "source_name": "浙江省人民政府"
+  },
+  {
+    "name": "径山茶",
+    "category": "非遗食品",
+    "summary": "省级非遗绿茶制作技艺，余杭径山炒制，清香甘醇，禅茶文化渊源深厚。",
+    "area": "杭州",
+    "source_url": "https://www.zj.gov.cn/zfxxgkold/170111114621749.pdf",
+    "source_name": "浙江省人民政府"
+  }
+]

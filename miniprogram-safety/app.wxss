@@ -1,0 +1,221 @@
+/* AI伴游 · 全局令牌（docs/UI-SPEC.md）
+   品牌橙 #FF6B4A / 品牌深 #E8552F / 墨色 #2A1F1A / 次级 #8A8078
+   背景 #F7F4F0 / 卡片 #FFFFFF / 安全绿 #12A47A / 警示红 #E5484D
+   圆角：卡片 40rpx(20px)、按钮 999rpx、小标签 16rpx(8px)
+   阴影：0 8rpx 24rpx rgba(42,31,26,0.06)
+   顶部渐变：linear-gradient(135deg,#FF8A65,#FF6B4A 55%,#F2543A) */
+
+page {
+  background: #F7F4F0;
+  color: #2A1F1A;
+  font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+  font-size: 28rpx;
+  line-height: 1.6;
+}
+
+view, text, input, textarea, scroll-view, picker, switch, slider {
+  box-sizing: border-box;
+}
+
+.page {
+  min-height: 100vh;
+  padding-bottom: 8rpx;
+}
+
+.wrap {
+  padding: 24rpx 32rpx 0;
+}
+
+.card {
+  background: #FFFFFF;
+  border-radius: 40rpx;
+  box-shadow: 0 8rpx 24rpx rgba(42, 31, 26, 0.06);
+  padding: 28rpx;
+}
+
+.card + .card {
+  margin-top: 24rpx;
+}
+
+.row {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+
+.between {
+  justify-content: space-between;
+}
+
+.title {
+  font-size: 36rpx;
+  font-weight: 700;
+}
+
+.sub {
+  font-size: 32rpx;
+  font-weight: 600;
+}
+
+.strong {
+  font-weight: 600;
+}
+
+.muted {
+  color: #8A8078;
+}
+
+.tiny {
+  font-size: 24rpx;
+  color: #8A8078;
+}
+
+.green {
+  color: #12A47A;
+}
+
+.danger {
+  color: #E5484D;
+}
+
+.tag {
+  display: inline-flex;
+  align-items: center;
+  padding: 4rpx 16rpx;
+  border-radius: 16rpx;
+  font-size: 22rpx;
+  background: rgba(255, 107, 74, 0.1);
+  color: #E8552F;
+}
+
+.tag-green {
+  background: rgba(18, 164, 122, 0.12);
+  color: #12A47A;
+}
+
+.tag-gray {
+  background: rgba(42, 31, 26, 0.06);
+  color: #8A8078;
+}
+
+.dot {
+  width: 16rpx;
+  height: 16rpx;
+  border-radius: 50%;
+  flex: none;
+}
+
+.dot-green {
+  background: #12A47A;
+}
+
+.dot-red {
+  background: #E5484D;
+}
+
+.btn {
+  height: 88rpx;
+  border-radius: 999rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 30rpx;
+  font-weight: 600;
+}
+
+.btn-primary {
+  background: #FF6B4A;
+  color: #FFFFFF;
+  box-shadow: 0 8rpx 24rpx rgba(255, 107, 74, 0.24);
+}
+
+.btn-ghost {
+  background: rgba(255, 107, 74, 0.1);
+  color: #E8552F;
+}
+
+.btn-plain {
+  background: rgba(42, 31, 26, 0.05);
+  color: #2A1F1A;
+}
+
+.btn-red {
+  background: #E5484D;
+  color: #FFFFFF;
+  box-shadow: 0 8rpx 24rpx rgba(229, 72, 77, 0.28);
+}
+
+.btn-off {
+  opacity: 0.5;
+}
+
+.tap {
+  transition: transform 120ms ease;
+}
+
+.tap:active {
+  transform: scale(0.96);
+}
+
+.offline-tag {
+  display: inline-flex;
+  align-items: center;
+  padding: 4rpx 16rpx;
+  border-radius: 16rpx;
+  font-size: 22rpx;
+  background: rgba(42, 31, 26, 0.06);
+  color: #8A8078;
+}
+
+.empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40rpx 0 24rpx;
+  text-align: center;
+}
+
+.empty-emoji {
+  font-size: 80rpx;
+  line-height: 1.2;
+  margin-bottom: 12rpx;
+}
+
+.sos-fab {
+  position: fixed;
+  right: 32rpx;
+  bottom: 48rpx;
+  width: 112rpx;
+  height: 112rpx;
+  border-radius: 50%;
+  background: #E5484D;
+  color: #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 12rpx 32rpx rgba(229, 72, 77, 0.36);
+  z-index: 60;
+  animation: breathe 2s ease-in-out infinite;
+}
+
+.sos-fab-text {
+  font-size: 26rpx;
+  font-weight: 700;
+  color: #FFFFFF;
+}
+
+@keyframes breathe {
+  0% { box-shadow: 0 12rpx 32rpx rgba(229, 72, 77, 0.36), 0 0 0 0 rgba(229, 72, 77, 0.35); }
+  70% { box-shadow: 0 12rpx 32rpx rgba(229, 72, 77, 0.36), 0 0 0 24rpx rgba(229, 72, 77, 0); }
+  100% { box-shadow: 0 12rpx 32rpx rgba(229, 72, 77, 0.36), 0 0 0 0 rgba(229, 72, 77, 0); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(8rpx); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes popIn {
+  from { opacity: 0; transform: scale(0.92); }
+  to { opacity: 1; transform: scale(1); }
+}

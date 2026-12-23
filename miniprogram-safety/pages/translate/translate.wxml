@@ -1,0 +1,75 @@
+<view class="page translate-page">
+  <view class="wrap">
+    <view class="lang-bar card">
+      <view class="lang tap {{fromLang === 'zh' ? 'lang-on' : ''}}" bindtap="setZh">中文</view>
+      <view class="swap tap" bindtap="swap">⇄</view>
+      <view class="lang tap {{fromLang === 'en' ? 'lang-on' : ''}}" bindtap="setEn">English</view>
+    </view>
+
+    <view class="card input-card">
+      <textarea
+        class="ta"
+        value="{{source}}"
+        maxlength="500"
+        placeholder="输入或粘贴要翻译的内容"
+        placeholder-class="ta-ph"
+        auto-height
+        bindinput="onInput"
+      />
+      <view class="row between ta-foot">
+        <text class="tiny">{{charCount}}/500</text>
+        <text wx:if="{{offline}}" class="offline-tag">离线模式</text>
+        <text wx:else class="tiny">{{fromLang === 'zh' ? '中文 → English' : 'English → 中文'}}</text>
+      </view>
+      <view class="btn btn-primary tap {{loading ? 'btn-off' : ''}}" bindtap="doTranslate">
+        {{loading ? '翻译中…' : '翻译'}}
+      </view>
+    </view>
+
+    <view wx:if="{{hasResult}}" class="card result-card">
+      <view class="row between">
+        <text class="tiny">{{engineLabel}}</text>
+        <text class="copy tap" bindtap="copy">{{copied ? '已复制' : '复制'}}</text>
+      </view>
+      <view class="result-text">{{target}}</view>
+      <view wx:if="{{note}}" class="tiny result-note">{{note}}</view>
+      <view wx:if="{{!matched}}" class="tiny result-warn">离线包没有收录这句，联网后可以拿到更自然的译文</view>
+    </view>
+
+    <view wx:else class="card">
+      <view class="empty">
+        <text class="empty-emoji">🌐</text>
+        <view class="strong">输入一句，或点下面的短语</view>
+        <view class="tiny">没网也能翻：离线短语包 {{phraseTotal}} 条随时可用</view>
+      </view>
+    </view>
+
+    <view class="sec-title">常用短语</view>
+
+    <scroll-view class="cat-scroll" scroll-x="true" show-scrollbar="false">
+      <view
+        wx:for="{{categories}}"
+        wx:key="key"
+        class="cat tap {{activeCategory === item.key ? 'cat-on' : ''}}"
+        data-key="{{item.key}}"
+        bindtap="onCategory"
+      >{{item.emoji}} {{item.name}}</view>
+    </scroll-view>
+
+    <view class="phrase-list">
+      <view
+        wx:for="{{phrases}}"
+        wx:key="key"
+        class="phrase tap"
+        data-zh="{{item.zh}}"
+        data-en="{{item.en}}"
+        bindtap="onPhrase"
+      >
+        <view class="p-zh">{{item.zh}}</view>
+        <view class="p-en">{{item.en}}</view>
+      </view>
+    </view>
+
+    <view class="tip-bar">无网络时自动使用离线短语包（{{phraseTotal}} 条）</view>
+  </view>
+</view>

@@ -1,0 +1,32 @@
+{
+  "pages": [
+    "pages/home/home",
+    "pages/translate/translate",
+    "pages/sos/sos"
+  ],
+  "window": {
+    "backgroundTextStyle": "light",
+    "navigationBarBackgroundColor": "#F7F4F0",
+    "navigationBarTitleText": "AI伴游 · 安全与沟通",
+    "navigationBarTextStyle": "black",
+    "backgroundColor": "#F7F4F0"
+  },
+  "tabBar": {
+    "color": "#8A8078",
+    "selectedColor": "#FF6B4A",
+    "backgroundColor": "#FFFFFF",
+    "borderStyle": "white",
+    "list": [
+      { "pagePath": "pages/home/home", "text": "概览" },
+      { "pagePath": "pages/translate/translate", "text": "翻译" },
+      { "pagePath": "pages/sos/sos", "text": "求助" }
+    ]
+  },
+  "permission": {
+    "scope.userLocation": {
+      "desc": "紧急求助时发送你的位置"
+    }
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json"
+}

@@ -1,0 +1,734 @@
+{
+  "dataset": "tier2-official-2026-12",
+  "compiled_on": "2026-12-20",
+  "note": "本目录保存公开官方页面的原始快照，仅用于公开数据整理与复核；版权归原网站所有。官方名录只是选择/事实来源，主题与偏好标签为本项目编辑映射。",
+  "sources": [
+    {
+      "url": "https://wlj.guiyang.gov.cn/wlfw/whxxcsmdml/202608/t20260805_90703239.html",
+      "city": "贵阳",
+      "publisher": "贵阳市文化和旅游局（贵阳市广播电视局、贵阳市文物局）",
+      "title": "贵阳贵安A级旅游景区名录（2026年7月）",
+      "kind": "official_detail",
+      "retrieved_on": "2026-12-20"
+    },
+    {
+      "url": "https://jnly.jinan.gov.cn/col38755/art/2023/art_38755_4761649.html",
+      "city": "济南",
+      "publisher": "济南市文化和旅游局",
+      "title": "济南市天下第一泉风景区（济南市文化和旅游局）",
+      "kind": "official_detail",
+      "retrieved_on": "2026-12-20"
+    },
+    {
+      "url": "https://www.jinan.gov.cn/col/col118356/art/2026/art_617e080e4dac4060bf30d8fdd4250475.html",
+      "city": "济南",
+      "publisher": "济南市文化和旅游局",
+      "title": "济南市A级景区名录、咨询电话（济南市文化和旅游局）",
+      "kind": "official_list",
+      "retrieved_on": "2026-12-20"
+    },
+    {
+      "url": "https://www.taiyuan.gov.cn/tsbwg.html",
+      "city": "太原",
+      "publisher": "太原市人民政府门户网站·景区荟萃",
+      "title": "太山博物馆",
+      "kind": "official_detail",
+      "retrieved_on": "2026-12-20"
+    },
+    {
+      "url": "https://www.taiyuan.gov.cn/jwsbwg.html",
+      "city": "太原",
+      "publisher": "太原市人民政府门户网站·景区荟萃",
+      "title": "崛围山博物馆",
+      "kind": "official_detail",
+      "retrieved_on": "2026-12-20"
+    },
+    {
+      "url": "https://www.taiyuan.gov.cn/stbwg.html",
+      "city": "太原",
+      "publisher": "太原市人民政府门户网站·景区荟萃",
+      "title": "双塔博物馆",
+      "kind": "official_detail",
+      "retrieved_on": "2026-12-20"
+    },
+    {
+      "url": "https://www.taiyuan.gov.cn/bqbhbwg.html",
+      "city": "太原",
+      "publisher": "太原市人民政府门户网站·景区荟萃",
+      "title": "北齐壁画博物馆",
+      "kind": "official_detail",
+      "retrieved_on": "2026-12-20"
+    },
+    {
+      "url": "https://www.taiyuan.gov.cn/jygckgbwg.html",
+      "city": "太原",
+      "publisher": "太原市人民政府门户网站·景区荟萃",
+      "title": "晋阳古城考古博物馆",
+      "kind": "official_detail",
+      "retrieved_on": "2026-12-20"
+    },
+    {
+      "url": "https://www.taiyuan.gov.cn/jsbwy.html",
+      "city": "太原",
+      "publisher": "太原市人民政府门户网站·景区荟萃",
+      "title": "晋商博物院",
+      "kind": "official_detail",
+      "retrieved_on": "2026-12-20"
+    },
+    {
+      "url": "https://www.taiyuan.gov.cn/gdmbwg.html",
+      "city": "太原",
+      "publisher": "太原市人民政府门户网站·景区荟萃",
+      "title": "关帝庙博物馆",
+      "kind": "official_detail",
+      "retrieved_on": "2026-12-20"
+    },
+    {
+      "url": "https://www.taiyuan.gov.cn/sxgmsfjzgmhdjng.html",
+      "city": "太原",
+      "publisher": "太原市人民政府门户网站·景区荟萃",
+      "title": "国民师范革命活动纪念馆",
+      "kind": "official_detail",
+      "retrieved_on": "2026-12-20"
+    },
+    {
+      "url": "https://www.taiyuan.gov.cn/bljzjbscjng.html",
+      "city": "太原",
+      "publisher": "太原市人民政府门户网站·景区荟萃",
+      "title": "八路军驻晋办事处纪念馆",
+      "kind": "official_detail",
+      "retrieved_on": "2026-12-20"
+    },
+    {
+      "url": "https://www.taiyuan.gov.cn/fhgy.html",
+      "city": "太原",
+      "publisher": "太原市人民政府门户网站·景区荟萃",
+      "title": "汾河公园",
+      "kind": "official_detail",
+      "retrieved_on": "2026-12-20"
+    },
+    {
+      "url": "https://www.taiyuan.gov.cn/cjslgy.html",
+      "city": "太原",
+      "publisher": "太原市人民政府门户网站·景区荟萃",
+      "title": "城郊森林公园",
+      "kind": "official_detail",
+      "retrieved_on": "2026-12-20"
+    },
+    {
+      "url": "https://www.taiyuan.gov.cn/wmsty.html",
+      "city": "太原",
+      "publisher": "太原市人民政府门户网站·景区荟萃",
+      "title": "万亩生态园",
+      "kind": "official_detail",
+      "retrieved_on": "2026-12-20"
+    },
+    {
+      "url": "https://www.taiyuan.gov.cn/jyhgy.html",
+      "city": "太原",
+      "publisher": "太原市人民政府门户网站·景区荟萃",
+      "title": "晋阳湖公园",
+      "kind": "official_detail",
+      "retrieved_on": "2026-12-20"
+    },
+    {
+      "url": "https://www.taiyuan.gov.cn/tyzwy.html",
+      "city": "太原",
+      "publisher": "太原市人民政府门户网站·景区荟萃",
+      "title": "太原植物园",
+      "kind": "official_detail",
+      "retrieved_on": "2026-12-20"
+    },
+    {
+      "url": "https://www.taiyuan.gov.cn/slgy.html",
+      "city": "太原",
+      "publisher": "太原市人民政府门户网站·景区荟萃",
+      "title": "森林公园",
+      "kind": "official_detail",
+      "retrieved_on": "2026-12-20"
+    },
+    {
+      "url": "https://www.taiyuan.gov.cn/dwy.html",
+      "city": "太原",
+      "publisher": "太原市人民政府门户网站·景区荟萃",
+      "title": "动物园",
+      "kind": "official_detail",
+      "retrieved_on": "2026-12-20"
+    },
+    {
+      "url": "https://www.taiyuan.gov.cn/jcbwg.html",
+      "city": "太原",
+      "publisher": "太原市人民政府门户网站·景区荟萃",
+      "title": "晋祠博物馆",
+      "kind": "official_detail",
+      "retrieved_on": "2026-12-20"
+    },
+    {
+      "url": "https://www.taiyuan.gov.cn/stgy.html",
+      "city": "太原",
+      "publisher": "太原市人民政府门户网站·景区荟萃",
+      "title": "双塔公园",
+      "kind": "official_detail",
+      "retrieved_on": "2026-12-20"
+    },
+    {
+      "url": "https://www.taiyuan.gov.cn/yzgy2.html",
+      "city": "太原",
+      "publisher": "太原市人民政府门户网站·景区荟萃",
+      "title": "迎泽公园",
+      "kind": "official_detail",
+      "retrieved_on": "2026-12-20"
+    },
+    {
+      "url": "https://www.taiyuan.gov.cn/jcgy.html",
+      "city": "太原",
+      "publisher": "太原市人民政府门户网站·景区荟萃",
+      "title": "晋祠公园",
+      "kind": "official_detail",
+      "retrieved_on": "2026-12-20"
+    },
+    {
+      "url": "https://www.taiyuan.gov.cn/ntzlsly.html",
+      "city": "太原",
+      "publisher": "太原市人民政府门户网站·景区荟萃",
+      "title": "牛驼寨烈士陵园",
+      "kind": "official_detail",
+      "retrieved_on": "2026-12-20"
+    },
+    {
+      "url": "https://www.taiyuan.gov.cn/dtgy.html",
+      "city": "太原",
+      "publisher": "太原市人民政府门户网站·景区荟萃",
+      "title": "稻田公园",
+      "kind": "official_detail",
+      "retrieved_on": "2026-12-20"
+    },
+    {
+      "url": "https://www.taiyuan.gov.cn/hpgy.html",
+      "city": "太原",
+      "publisher": "太原市人民政府门户网站·景区荟萃",
+      "title": "和平公园",
+      "kind": "official_detail",
+      "retrieved_on": "2026-12-20"
+    },
+    {
+      "url": "https://www.taiyuan.gov.cn/lcgy.html",
+      "city": "太原",
+      "publisher": "太原市人民政府门户网站·景区荟萃",
+      "title": "龙城公园",
+      "kind": "official_detail",
+      "retrieved_on": "2026-12-20"
+    },
+    {
+      "url": "https://www.taiyuan.gov.cn/tlsskbwg.html",
+      "city": "太原",
+      "publisher": "太原市人民政府门户网站·景区荟萃",
+      "title": "龙山石窟博物馆",
+      "kind": "official_detail",
+      "retrieved_on": "2026-12-20"
+    },
+    {
+      "url": "https://www.taiyuan.gov.cn/tysbwg.html",
+      "city": "太原",
+      "publisher": "太原市人民政府门户网站·景区荟萃",
+      "title": "太原市博物馆",
+      "kind": "official_detail",
+      "retrieved_on": "2026-12-20"
+    },
+    {
+      "url": "https://www.taiyuan.gov.cn/lsskbwg.html",
+      "city": "太原",
+      "publisher": "太原市人民政府门户网站·景区荟萃",
+      "title": "龙山石窟博物馆",
+      "kind": "official_detail",
+      "retrieved_on": "2026-12-20"
+    },
+    {
+      "url": "https://www.taiyuan.gov.cn/slgy2.html",
+      "city": "太原",
+      "publisher": "太原市人民政府门户网站·景区荟萃",
+      "title": "森林公园",
+      "kind": "official_detail",
+      "retrieved_on": "2026-12-20"
+    },
+    {
+      "url": "https://www.taiyuan.gov.cn/wygy.html",
+      "city": "太原",
+      "publisher": "太原市人民政府门户网站·景区荟萃",
+      "title": "文瀛公园",
+      "kind": "official_detail",
+      "retrieved_on": "2026-12-20"
+    },
+    {
+      "url": "https://www.taiyuan.gov.cn/yzs.html",
+      "city": "太原",
+      "publisher": "太原市人民政府门户网站·景区荟萃",
+      "title": "永祚寺",
+      "kind": "official_detail",
+      "retrieved_on": "2026-12-20"
+    },
+    {
+      "url": "https://www.taiyuan.gov.cn/drjgy.html",
+      "city": "太原",
+      "publisher": "太原市人民政府门户网站·景区荟萃",
+      "title": "狄仁杰公园",
+      "kind": "official_detail",
+      "retrieved_on": "2026-12-20"
+    },
+    {
+      "url": "https://www.taiyuan.gov.cn/yzdq.html",
+      "city": "太原",
+      "publisher": "太原市人民政府门户网站·景区荟萃",
+      "title": "迎泽大桥",
+      "kind": "official_detail",
+      "retrieved_on": "2026-12-20"
+    },
+    {
+      "url": "https://www.taiyuan.gov.cn/yqy.html",
+      "city": "太原",
+      "publisher": "太原市人民政府门户网站·景区荟萃",
+      "title": "雁丘园",
+      "kind": "official_detail",
+      "retrieved_on": "2026-12-20"
+    },
+    {
+      "url": "http://wlj.xm.gov.cn/bmyw/lytj/ajml/202508/t20250826_2952262.htm",
+      "city": "厦门",
+      "publisher": "厦门市文化和旅游局",
+      "title": "鼓浪屿景区简介",
+      "kind": "official_detail",
+      "retrieved_on": "2026-12-20"
+    },
+    {
+      "url": "http://wlj.xm.gov.cn/bmyw/lytj/ajml/202508/t20250826_2952259.htm",
+      "city": "厦门",
+      "publisher": "厦门市文化和旅游局",
+      "title": "厦门市A级旅游景区列表（截至2025年11月4日）",
+      "kind": "official_list",
+      "retrieved_on": "2026-12-20"
+    },
+    {
+      "url": "http://wlj.xm.gov.cn/bmyw/lytj/ajml/202508/t20250826_2952263.htm",
+      "city": "厦门",
+      "publisher": "厦门市文化和旅游局",
+      "title": "胡里山炮台简介",
+      "kind": "official_detail",
+      "retrieved_on": "2026-12-20"
+    },
+    {
+      "url": "http://wlj.xm.gov.cn/bmyw/lytj/ajml/202508/t20250826_2952278.htm",
+      "city": "厦门",
+      "publisher": "厦门市文化和旅游局",
+      "title": "集美鳌园简介",
+      "kind": "official_detail",
+      "retrieved_on": "2026-12-20"
+    },
+    {
+      "url": "http://wlj.xm.gov.cn/bmyw/lytj/ajml/202508/t20250826_2952275.htm",
+      "city": "厦门",
+      "publisher": "厦门市文化和旅游局",
+      "title": "厦门日月谷温泉主题公园简介",
+      "kind": "official_detail",
+      "retrieved_on": "2026-12-20"
+    },
+    {
+      "url": "http://wlj.xm.gov.cn/bmyw/lytj/ajml/202508/t20250826_2952277.htm",
+      "city": "厦门",
+      "publisher": "厦门市文化和旅游局",
+      "title": "天竺山森林公园简介",
+      "kind": "official_detail",
+      "retrieved_on": "2026-12-20"
+    },
+    {
+      "url": "http://wlj.xm.gov.cn/bmyw/lytj/ajml/202508/t20250826_2952268.htm",
+      "city": "厦门",
+      "publisher": "厦门市文化和旅游局",
+      "title": "北辰山旅游景区简介",
+      "kind": "official_detail",
+      "retrieved_on": "2026-12-20"
+    },
+    {
+      "url": "http://wlj.xm.gov.cn/bmyw/lytj/ajml/202508/t20250826_2952272.htm",
+      "city": "厦门",
+      "publisher": "厦门市文化和旅游局",
+      "title": "厦门方特旅游区简介",
+      "kind": "official_detail",
+      "retrieved_on": "2026-12-20"
+    },
+    {
+      "url": "http://wlj.xm.gov.cn/bmyw/lytj/ajml/202508/t20250826_2952265.htm",
+      "city": "厦门",
+      "publisher": "厦门市文化和旅游局",
+      "title": "诚毅科技探索中心简介",
+      "kind": "official_detail",
+      "retrieved_on": "2026-12-20"
+    },
+    {
+      "url": "http://wlj.xm.gov.cn/bmyw/lytj/ajml/202508/t20250826_2952269.htm",
+      "city": "厦门",
+      "publisher": "厦门市文化和旅游局",
+      "title": "厦门老院子景区介绍",
+      "kind": "official_detail",
+      "retrieved_on": "2026-12-20"
+    },
+    {
+      "url": "http://wlj.xm.gov.cn/bmyw/lytj/ajml/202508/t20250826_2952266.htm",
+      "city": "厦门",
+      "publisher": "厦门市文化和旅游局",
+      "title": "厦门惠和石文化园",
+      "kind": "official_detail",
+      "retrieved_on": "2026-12-20"
+    },
+    {
+      "url": "http://wlj.xm.gov.cn/bmyw/lytj/ajml/202508/t20250826_2952276.htm",
+      "city": "厦门",
+      "publisher": "厦门市文化和旅游局",
+      "title": "厦门灵玲国际马戏城简介",
+      "kind": "official_detail",
+      "retrieved_on": "2026-12-20"
+    },
+    {
+      "url": "http://wlj.xm.gov.cn/bmyw/lytj/ajml/202511/t20251106_2964925.htm",
+      "city": "厦门",
+      "publisher": "厦门市文化和旅游局",
+      "title": "同安影视城简介",
+      "kind": "official_detail",
+      "retrieved_on": "2026-12-20"
+    },
+    {
+      "url": "http://wlj.xm.gov.cn/bmyw/lytj/ajml/202508/t20250826_2952273.htm",
+      "city": "厦门",
+      "publisher": "厦门市文化和旅游局",
+      "title": "厦门奥林匹克博物馆简介",
+      "kind": "official_detail",
+      "retrieved_on": "2026-12-20"
+    },
+    {
+      "url": "http://wlj.xm.gov.cn/bmyw/lytj/ajml/202508/t20250826_2952261.htm",
+      "city": "厦门",
+      "publisher": "厦门市文化和旅游局",
+      "title": "大嶝小镇·台湾免税公园简介",
+      "kind": "official_detail",
+      "retrieved_on": "2026-12-20"
+    },
+    {
+      "url": "http://wlj.xm.gov.cn/bmyw/lytj/ajml/202508/t20250826_2952264.htm",
+      "city": "厦门",
+      "publisher": "厦门市文化和旅游局",
+      "title": "古龙酱文化园简介",
+      "kind": "official_detail",
+      "retrieved_on": "2026-12-20"
+    },
+    {
+      "url": "http://wlj.xm.gov.cn/bmyw/lytj/ajml/202508/t20250826_2952270.htm",
+      "city": "厦门",
+      "publisher": "厦门市文化和旅游局",
+      "title": "双龙潭生态运动景区简介",
+      "kind": "official_detail",
+      "retrieved_on": "2026-12-20"
+    },
+    {
+      "url": "http://wlj.xm.gov.cn/bmyw/lytj/ajml/202511/t20251106_2964922.htm",
+      "city": "厦门",
+      "publisher": "厦门市文化和旅游局",
+      "title": "英雄三岛战地观光园简介",
+      "kind": "official_detail",
+      "retrieved_on": "2026-12-20"
+    },
+    {
+      "url": "http://wlj.xm.gov.cn/bmyw/lytj/ajml/202508/t20250826_2952274.htm",
+      "city": "厦门",
+      "publisher": "厦门市文化和旅游局",
+      "title": "凌云玉石博物馆简介",
+      "kind": "official_detail",
+      "retrieved_on": "2026-12-20"
+    }
+  ],
+  "raw_snapshots": [
+    {
+      "file": "data/tier2/raw/guiyang-list.html",
+      "bytes": 36642,
+      "sha256": "42b398042700ab477b66029befe24c9b6ba9837db747454b4cbef06431cefaa5"
+    },
+    {
+      "file": "data/tier2/raw/guiyang-list.xlsx",
+      "bytes": 41413,
+      "sha256": "4d9b0b3b418ec35968ca38955ce0aff79e4daa11eff78669e45ed3b8f2451720"
+    },
+    {
+      "file": "data/tier2/raw/jinan-detail-tianxia.html",
+      "bytes": 13153,
+      "sha256": "eb2f14174525b9bca474c03f11f339804b101f631b33641b0ec196bfd56defa7"
+    },
+    {
+      "file": "data/tier2/raw/jinan-list.html",
+      "bytes": 100263,
+      "sha256": "ec2d2011e7c52bfb2ba5c6ebe6e56df3d65a0c4365b3fd03b9ebbf9b04a02d63"
+    },
+    {
+      "file": "data/tier2/raw/taiyuan-jq.html",
+      "bytes": 28272,
+      "sha256": "f2d42fb600266bb77237bfba147015a0c9ec9a4eb49b95347368575cc1d50eb2"
+    },
+    {
+      "file": "data/tier2/raw/ty-bljzjbscjng.html",
+      "bytes": 19058,
+      "sha256": "4181070907309a23353a45aac7cd6b02b365c9b38b174ceabf7cf783766ff6a2"
+    },
+    {
+      "file": "data/tier2/raw/ty-bqbhbwg.html",
+      "bytes": 18168,
+      "sha256": "136e9c18913239858ea6c177236c5efa129e8490aa078ef2b556c21ca3ac1ac5"
+    },
+    {
+      "file": "data/tier2/raw/ty-cjslgy.html",
+      "bytes": 14682,
+      "sha256": "1fbbe6024ae9b5409eaf2e552a33922243a0b46fe76d032287d7beb18427f0d8"
+    },
+    {
+      "file": "data/tier2/raw/ty-drjgy.html",
+      "bytes": 12426,
+      "sha256": "98027d4510258039f24f90f2a847296983dce909f8ab656c596e84891c8f7906"
+    },
+    {
+      "file": "data/tier2/raw/ty-dtgy.html",
+      "bytes": 12089,
+      "sha256": "fcc2ad44b18ad104a5de2b0f3537f5dc4c42ff08ffef3c3f65911879f4742e34"
+    },
+    {
+      "file": "data/tier2/raw/ty-dwy.html",
+      "bytes": 14038,
+      "sha256": "d6982f06749e33a55961f01545f479503dd315813c3655a33ea24495f42cab8e"
+    },
+    {
+      "file": "data/tier2/raw/ty-fhgy.html",
+      "bytes": 15210,
+      "sha256": "334968862639168bce0db13b3b1e6895b62c3fe33a8133301ad32a1c52e2ac03"
+    },
+    {
+      "file": "data/tier2/raw/ty-gdmbwg.html",
+      "bytes": 12243,
+      "sha256": "d4c7cca757f65a010d23cbbc7d6408bfd28e6e7a6560c3b0a8e99a5fc1572be4"
+    },
+    {
+      "file": "data/tier2/raw/ty-hpgy.html",
+      "bytes": 14152,
+      "sha256": "d36fdefc6151403b2a46e728bbc8dfa8f7cf2b58e9d5dc26d15a7ba8505157c8"
+    },
+    {
+      "file": "data/tier2/raw/ty-jcbwg.html",
+      "bytes": 16934,
+      "sha256": "04a13bec6cba1ed54b8c90dcaedb128baed600b41c6bc1f316594024fd856a98"
+    },
+    {
+      "file": "data/tier2/raw/ty-jcgy.html",
+      "bytes": 13242,
+      "sha256": "edcdcb9638d32cac3e4beec3d1646830778199db4a7e48f669f9b1e4164b740e"
+    },
+    {
+      "file": "data/tier2/raw/ty-jsbwy.html",
+      "bytes": 11336,
+      "sha256": "b76996ff8a68f2a417e6679a52007cc37a6eb61b71438cc798f8b678abb1643a"
+    },
+    {
+      "file": "data/tier2/raw/ty-jwsbwg.html",
+      "bytes": 13007,
+      "sha256": "a24488244b856e8afa67946c53c8c382235fc560c6c20f700e0313a4c53af33e"
+    },
+    {
+      "file": "data/tier2/raw/ty-jygckgbwg.html",
+      "bytes": 9684,
+      "sha256": "b8435eea8d217ff0a1e8000ac53b077eea36809ef707bcbfb13477b4ca2e2b79"
+    },
+    {
+      "file": "data/tier2/raw/ty-jyhgy.html",
+      "bytes": 22578,
+      "sha256": "c5e47937b6f82fe59837404b6fd4be29c3bd93ea402eb9512035d5ae6084db9f"
+    },
+    {
+      "file": "data/tier2/raw/ty-lcgy.html",
+      "bytes": 12187,
+      "sha256": "8719b8a33193381de80591e77ce219b7dd8f24743a396ba7241d2d2271acedf2"
+    },
+    {
+      "file": "data/tier2/raw/ty-lsskbwg.html",
+      "bytes": 16769,
+      "sha256": "60a8fed3ae2c9aa82584bb01fc8ef0578cb8f2e27e3c6c09d2f5d9729e50a0a2"
+    },
+    {
+      "file": "data/tier2/raw/ty-ntzlsly.html",
+      "bytes": 12819,
+      "sha256": "e72e756074495d8dcbe27b2679e4a1d641f15013d6c3c3ccc9a585d6f0750023"
+    },
+    {
+      "file": "data/tier2/raw/ty-slgy.html",
+      "bytes": 15092,
+      "sha256": "941e4c03ca6b4bff8b821a53edcfeb268cc7c1169665d9a3b8718ff231ad2393"
+    },
+    {
+      "file": "data/tier2/raw/ty-slgy2.html",
+      "bytes": 12789,
+      "sha256": "44a38ba3c180a87f3d0c4d061dff22dee4759b2f4f8e6d67731a81438a561349"
+    },
+    {
+      "file": "data/tier2/raw/ty-stbwg.html",
+      "bytes": 15639,
+      "sha256": "a6dad14c73da251be3ef1b69183facbc4e0be3a769e2fc07baef1304d67b047e"
+    },
+    {
+      "file": "data/tier2/raw/ty-stgy.html",
+      "bytes": 17500,
+      "sha256": "cf874d7c998b20623097dd833b3f0aca401b191d3a3e070c2c453c62d9d8f740"
+    },
+    {
+      "file": "data/tier2/raw/ty-sxgmsfjzgmhdjng.html",
+      "bytes": 12305,
+      "sha256": "9e8a7ddb5c5fef1218104e04765b0efb573cb20c3ab7866bbb6cb0e2b04c90c1"
+    },
+    {
+      "file": "data/tier2/raw/ty-tlsskbwg.html",
+      "bytes": 12176,
+      "sha256": "a6dcfce39950dc8568606f70bbc7c376742139f6bba160670654d2ba4d88a79b"
+    },
+    {
+      "file": "data/tier2/raw/ty-tsbwg.html",
+      "bytes": 15375,
+      "sha256": "994db1d50345e978de1d03daddb73d04d5bdeebbb8f74727a181a1a82c241cb1"
+    },
+    {
+      "file": "data/tier2/raw/ty-tysbwg.html",
+      "bytes": 14324,
+      "sha256": "34bfaabc26551086360d7fb8437592bae11a09106270d3110db4a98eee899a8e"
+    },
+    {
+      "file": "data/tier2/raw/ty-tyzwy.html",
+      "bytes": 18448,
+      "sha256": "7da52bc1d2f1c67b800c60b339b64be0739b4cf72bfab774a6c19966f92e1458"
+    },
+    {
+      "file": "data/tier2/raw/ty-wmsty.html",
+      "bytes": 12470,
+      "sha256": "c7583f2b541c58403f8711ba75daa057dc73d41b1501141b3ae6b52e05d759e8"
+    },
+    {
+      "file": "data/tier2/raw/ty-wygy.html",
+      "bytes": 16220,
+      "sha256": "5c4d8dc88090b28e8ca2eaae5c4737d35d9e9ec0b4e34140d0fa40b1b7cc41fe"
+    },
+    {
+      "file": "data/tier2/raw/ty-yqy.html",
+      "bytes": 14964,
+      "sha256": "d464be059c8b1bd80ac4d96bba3d1f2c9e9cfaf39d45dd0f500ffcc9fb179464"
+    },
+    {
+      "file": "data/tier2/raw/ty-yzdq.html",
+      "bytes": 16563,
+      "sha256": "10de8e21eac4d88703dd3b5ce9846ae065f083ae51a48e983f2fd5a1ace4e131"
+    },
+    {
+      "file": "data/tier2/raw/ty-yzgy2.html",
+      "bytes": 15301,
+      "sha256": "2de1532297ca377bd2db301a6c2ea62da1742425586b54f0d562fb014e700176"
+    },
+    {
+      "file": "data/tier2/raw/ty-yzs.html",
+      "bytes": 12989,
+      "sha256": "e33fbbd8981ac4514988f91f2e70e93e0952089435e653a9447f069f84946bb3"
+    },
+    {
+      "file": "data/tier2/raw/xiamen-detail-2952261.html",
+      "bytes": 16234,
+      "sha256": "584a8ff1163acf150641f984f116a58be978dbaa94ccd6071f257e0837af522d"
+    },
+    {
+      "file": "data/tier2/raw/xiamen-detail-2952262.html",
+      "bytes": 16734,
+      "sha256": "35e2f311d0c2ee956ea8b16c31d78a1eff9c20f01661297e12efcfd74cada30d"
+    },
+    {
+      "file": "data/tier2/raw/xiamen-detail-2952263.html",
+      "bytes": 16419,
+      "sha256": "85e743e8603e6f667f776ce11bedd13bba056dffe93e167741cd6bb1ac49d645"
+    },
+    {
+      "file": "data/tier2/raw/xiamen-detail-2952264.html",
+      "bytes": 16198,
+      "sha256": "8c5293e80c947ba37ec76581bde2a762b9ddef9325988746d93c33a9c1becf84"
+    },
+    {
+      "file": "data/tier2/raw/xiamen-detail-2952265.html",
+      "bytes": 16439,
+      "sha256": "57a4e284092d48903970106ecb7559b9da9e6e44497b3e3612dfdc3e86de7e83"
+    },
+    {
+      "file": "data/tier2/raw/xiamen-detail-2952266.html",
+      "bytes": 16306,
+      "sha256": "c63b30b71121ab5c5a1437e67bf22b379de323732616bf2e074f2b0f16847536"
+    },
+    {
+      "file": "data/tier2/raw/xiamen-detail-2952268.html",
+      "bytes": 16343,
+      "sha256": "c6de5df17765412839690f12d657160640964e541515cba8c83625c486a8f2cf"
+    },
+    {
+      "file": "data/tier2/raw/xiamen-detail-2952269.html",
+      "bytes": 16157,
+      "sha256": "f37e6e2bcfc664642f40b619f3c4f64ad64b02f8a850c4cd9f8398cb981c764f"
+    },
+    {
+      "file": "data/tier2/raw/xiamen-detail-2952270.html",
+      "bytes": 16318,
+      "sha256": "e3f9ae80d49261f1be5188741ad417ddc5f36c9dcaed62e06b6982ef3f8be9f3"
+    },
+    {
+      "file": "data/tier2/raw/xiamen-detail-2952272.html",
+      "bytes": 16727,
+      "sha256": "47bce86f5cc31b5ab6b1c341fbd2ae94d41e991ec8a8cf8555bfc6fc8b2c5464"
+    },
+    {
+      "file": "data/tier2/raw/xiamen-detail-2952273.html",
+      "bytes": 16122,
+      "sha256": "4f726613fd7e231b4d0a153c4e96c5a7e64c7cd529539789dd48a7621ae76487"
+    },
+    {
+      "file": "data/tier2/raw/xiamen-detail-2952274.html",
+      "bytes": 16041,
+      "sha256": "c73dcbedeeee68d14f4ad0f46b64932b55b4f11e6337b97c7eb51360b78a72f1"
+    },
+    {
+      "file": "data/tier2/raw/xiamen-detail-2952275.html",
+      "bytes": 16234,
+      "sha256": "c0f78cea545daabf3e2b16c74953269840922a8274a159e17dd9db7319dd4a96"
+    },
+    {
+      "file": "data/tier2/raw/xiamen-detail-2952276.html",
+      "bytes": 16200,
+      "sha256": "62ed6e94e2168a54a06df8ac5b32ee3e0e072ddc20ab7d7645e5cab503d41bb9"
+    },
+    {
+      "file": "data/tier2/raw/xiamen-detail-2952277.html",
+      "bytes": 16327,
+      "sha256": "9e6e46a15fe5a4c621e5852dc85546e4f48a68420e5d02377cc429ecb4a71d05"
+    },
+    {
+      "file": "data/tier2/raw/xiamen-detail-2952278.html",
+      "bytes": 16649,
+      "sha256": "5134516c9cacfb2ace094dc70a95ae23a975f0357ebf790d80c1361c3143f54f"
+    },
+    {
+      "file": "data/tier2/raw/xiamen-detail-2964922.html",
+      "bytes": 16260,
+      "sha256": "5fbb3c8ba2a047264569275d9534eba72fa5af4ea4822bb3f1fb0e09f2032c55"
+    },
+    {
+      "file": "data/tier2/raw/xiamen-detail-2964925.html",
+      "bytes": 15961,
+      "sha256": "dcc39748dc18489015be8311b22cf7f3e8244264403d6bed5dc3565c8ec97dcc"
+    },
+    {
+      "file": "data/tier2/raw/xiamen-list.html",
+      "bytes": 98940,
+      "sha256": "fa6342fda155fac435e481c011005ee28f61499b2ce21cb2360be14503392902"
+    }
+  ]
+}

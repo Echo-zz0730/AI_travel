@@ -1,0 +1,9 @@
+{
+  "desc": "smoke",
+  "rules": [
+    {
+      "action": "allow",
+      "page": "*"
+    }
+  ]
+}

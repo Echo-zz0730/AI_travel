@@ -1,0 +1,12 @@
+[
+  { "name": "过桥米线", "category": "招牌菜", "summary": "建新园过桥米线烹制技艺为省级非遗。滚烫高汤配生片与米线即涮即食，汤鲜味浓、米线爽滑，是昆明乃至云南最负盛名的代表美食。", "area": "官渡区", "source_url": "https://whhlyj.km.gov.cn/upload/resources/file/2024/12/24/4042174.docx", "source_name": "昆明市文化和旅游局" },
+  { "name": "汽锅鸡", "category": "招牌菜", "summary": "以建水紫陶汽锅隔水蒸制，鸡肉原汁原味、汤清味醇，不加一滴水而鲜香自出，是滇菜中极具特色的名馔。", "area": "昆明市", "source_url": "https://swj.km.gov.cn/c/2025-02-14/4952777.shtml", "source_name": "昆明市商务局" },
+  { "name": "宜良烧鸭", "category": "招牌菜", "summary": "宜良烤鸭制作技艺为省级非遗。以当地土鸭炭火烤制，皮脆肉嫩、色泽红亮，配椒盐或甜酱食用，香酥可口。", "area": "宜良县", "source_url": "https://whhlyj.km.gov.cn/c/2020-12-08/3773561.shtml", "source_name": "昆明市文化和旅游局" },
+  { "name": "小锅米线", "category": "小吃", "summary": "用小铜锅单份现煮，米线配鲜肉、酸腌菜、韭菜等，汤浓酸辣、热气腾腾，是昆明人日常最爱的街边滋味。", "area": "昆明市", "source_url": "https://swj.km.gov.cn/c/2025-02-14/4952777.shtml", "source_name": "昆明市商务局" },
+  { "name": "官渡粑粑", "category": "小吃", "summary": "官渡粑粑制作技艺为市级非遗。面皮包裹芝麻、豆沙等馅料烘烤，外酥内软、香甜适口，是官渡古镇的标志性小吃。", "area": "官渡区", "source_url": "https://whhlyj.km.gov.cn/upload/resources/file/2024/12/24/4042174.docx", "source_name": "昆明市文化和旅游局" },
+  { "name": "烧饵块", "category": "小吃", "summary": "将大米蒸熟捣制压成饼状，炭火烤软后抹上酱料、夹入油条等，软糯筋道、酱香浓郁，是昆明传统早点。", "area": "官渡区", "source_url": "https://whhlyj.km.gov.cn/c/2020-12-08/3773561.shtml", "source_name": "昆明市文化和旅游局" },
+  { "name": "豌豆粉", "category": "小吃", "summary": "以豌豆磨浆熬制凝结成块，切条凉拌，配酸辣调料，清凉爽口、酸香开胃，是昆明夏日常见的消暑小吃。", "area": "昆明市", "source_url": "https://swj.km.gov.cn/c/2025-02-14/4952777.shtml", "source_name": "昆明市商务局" },
+  { "name": "路南卤腐", "category": "非遗食品", "summary": "路南卤腐制作技艺为市级非遗。以石林当地黄豆与辣椒等发酵腌制，质地细腻、咸辣鲜香，是佐餐下饭的经典调味品。", "area": "石林县", "source_url": "https://whhlyj.km.gov.cn/upload/resources/file/2024/12/24/4042174.docx", "source_name": "昆明市文化和旅游局" },
+  { "name": "寻甸牛干巴", "category": "非遗食品", "summary": "寻甸牛干巴制作技艺为省级非遗。选用当地黄牛肉腌制风干，肉香浓郁、嚼劲十足，是昆明回民聚居区的传统名食。", "area": "寻甸县", "source_url": "https://whhlyj.km.gov.cn/c/2020-12-08/3773561.shtml", "source_name": "昆明市文化和旅游局" },
+  { "name": "杨林肥酒", "category": "非遗食品", "summary": "杨林肥酒制作技艺为省级非遗。以高粱酿造并加入多种药材，酒色翠绿、口感醇和，是嵩明县传承百年的特色佳酿。", "area": "嵩明县", "source_url": "https://whhlyj.km.gov.cn/c/2020-12-08/3773561.shtml", "source_name": "昆明市文化和旅游局" }
+]

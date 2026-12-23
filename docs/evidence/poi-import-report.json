@@ -1,0 +1,300 @@
+{
+  "generated_at": "2026-12-20T11:29:03.736Z",
+  "source": {
+    "repo": "https://gitee.com/echo_zz1207/machine_learning",
+    "revision": "7461a6dc14369edb02cbd00fdec3dd287f17b74b",
+    "input_kind": "csv",
+    "files": [
+      {
+        "path": "data/gitee/dataset_selected.csv",
+        "bytes": 1842595,
+        "sha256": "a5c6b3f331f6df7b49c0adf70f7df49e7d6ce5ae823f301c99fef19dfd901c2b"
+      },
+      {
+        "path": "data/gitee/raw_clean.csv",
+        "bytes": 2100967,
+        "sha256": "bbdd0a2d7ad4b0c7ef5a76a4beea922772ee739fb6d73a2657d007955ccd416f"
+      }
+    ]
+  },
+  "output": {
+    "json": "share/data/offline-poi.json",
+    "js_module": "share/data/offline-poi.js",
+    "miniprogram_json": "miniprogram/core/data/offline-poi.json",
+    "database": {
+      "path": "server/data/travel.db",
+      "imported": 520,
+      "total": 520,
+      "journal_mode": "wal"
+    }
+  },
+  "counts": {
+    "selected_entities": 337,
+    "raw_records": 1832,
+    "raw_official_attractions": 377,
+    "exported_pois": 520,
+    "gitee_beijing_pois": 337,
+    "other_city_pois_preserved": 183,
+    "with_coordinates": 317,
+    "without_coordinates": 203,
+    "with_play_tags": 450,
+    "theme_distribution": {
+      "博物展馆": 164,
+      "自然山水": 153,
+      "休闲游乐": 139,
+      "历史古迹": 64
+    },
+    "tag_distribution": {
+      "博物馆": 153,
+      "登山": 108,
+      "红叶": 28,
+      "赏花": 114,
+      "踏青": 159,
+      "避暑": 54,
+      "银杏": 39,
+      "漂流": 25,
+      "采摘": 28,
+      "休闲娱乐": 141,
+      "温泉": 22,
+      "滑雪": 16,
+      "烧烤": 17,
+      "遗产古迹": 38,
+      "人文": 54,
+      "历史": 36,
+      "世界遗产": 2,
+      "万国建筑": 1,
+      "拍照": 10,
+      "海岛": 1,
+      "自然": 59,
+      "植物": 2,
+      "雨林": 1,
+      "园林": 1,
+      "海防": 1,
+      "红色旅游": 11,
+      "嘉庚建筑": 1,
+      "慢节奏": 20,
+      "非遗": 10,
+      "亲子": 23,
+      "演出": 3,
+      "主题乐园": 2,
+      "度假": 1,
+      "研学": 25,
+      "夜生活": 1,
+      "夜景": 1,
+      "石雕": 1,
+      "美食": 11,
+      "体育": 1,
+      "奥运": 1,
+      "购物": 6,
+      "古法酿造": 1,
+      "军事": 1,
+      "泉水": 1,
+      "古建筑": 18,
+      "瀑布": 2,
+      "森林": 2,
+      "秋景": 1,
+      "佛像": 1,
+      "佛教": 1,
+      "工业旅游": 1,
+      "猴子": 1,
+      "公园": 1,
+      "城市地标": 2,
+      "古镇": 1,
+      "湿地": 1,
+      "国学": 1,
+      "溶洞": 1,
+      "峡谷": 2,
+      "地质": 1,
+      "矿物": 1,
+      "徒步": 1,
+      "天坑": 1,
+      "极限运动": 1,
+      "山地": 1,
+      "古建": 2,
+      "唐碑": 1,
+      "双塔": 1,
+      "网红电梯": 1,
+      "遛娃": 1,
+      "动物": 1,
+      "古树": 1,
+      "石窟": 1
+    },
+    "top_districts": [
+      [
+        "朝阳区",
+        46
+      ],
+      [
+        "西城区",
+        35
+      ],
+      [
+        "海淀区",
+        30
+      ],
+      [
+        "东城区",
+        27
+      ],
+      [
+        "莱芜区",
+        20
+      ],
+      [
+        "密云区",
+        18
+      ],
+      [
+        "昌平区",
+        16
+      ],
+      [
+        "房山区",
+        16
+      ],
+      [
+        "章丘区",
+        14
+      ],
+      [
+        "丰台区",
+        13
+      ],
+      [
+        "门头沟区",
+        13
+      ],
+      [
+        "延庆区",
+        13
+      ]
+    ]
+  },
+  "checks": {
+    "theme_values": [
+      "博物展馆",
+      "自然山水",
+      "历史古迹",
+      "休闲游乐"
+    ],
+    "play_tag_vocabulary": [
+      "博物馆",
+      "休闲娱乐",
+      "赏花",
+      "踏青",
+      "遗产古迹",
+      "银杏",
+      "避暑",
+      "温泉",
+      "滑雪",
+      "登山",
+      "红叶",
+      "采摘",
+      "漂流",
+      "烧烤"
+    ],
+    "warnings": [],
+    "invalid_coordinates_excluded": [
+      {
+        "entity_id": "E37774",
+        "canonical_name": "北京中国紫檀博物馆",
+        "raw_lat": "41.3734652985",
+        "raw_lng": "120.3025238845"
+      },
+      {
+        "entity_id": "E29957",
+        "canonical_name": "长寿山",
+        "raw_lat": "40.07377",
+        "raw_lng": "119.762149"
+      }
+    ],
+    "missing_raw": [],
+    "summary_max_chars": 320,
+    "sample": [
+      {
+        "entity_id": "E00475",
+        "canonical_name": "北京长辛店二·七纪念馆",
+        "city": "北京",
+        "theme": "博物展馆",
+        "tags": [
+          "博物馆"
+        ],
+        "summary": "整个建筑由四个四合院组成,四面各有一个中式门楼,均为钢盘水泥仿木结构,古脊明柱,水刷石镶衬,清晰别致,古朴典雅,落落大方 馆藏 馆内共8个展室,陈列二七斗争的史料和文物,柜外陈设大件文物、油 烈士墓地画和模型等。... 北京长辛店二·七纪念馆 1983年2月6日,欣逢二七斗争六十周年,工厂隆重召开纪念大会,举行了“长辛店二·七纪念馆” 奠基典礼。王震同志为纪念馆奠基石揭幕并填了第一锹土。自即日起,由中华全国总工会、铁道部、北京市共同投资兴建的“长辛店二·七纪念馆”破土动工。",
+        "lat": 39.836569,
+        "lng": 116.212226,
+        "source_url": "https://s.visitbeijing.com.cn/attraction/118147",
+        "district": "丰台区",
+        "level": "",
+        "n_sources": 1,
+        "theme_margin": 1,
+        "split": "train",
+        "fold": 3,
+        "source_record_id": "R01689",
+        "source_title": "北京长辛店二·七纪念馆",
+        "source_name": "北京旅游网 / Gitee machine_learning",
+        "source_type": "official_tourism_aggregated",
+        "dataset": "gitee-machine-learning",
+        "summary_source": "gitee_stage2_text_main"
+      },
+      {
+        "entity_id": "E00855",
+        "canonical_name": "北京市丰台区北宫国家森林公园",
+        "city": "北京",
+        "theme": "自然山水",
+        "tags": [
+          "登山",
+          "红叶",
+          "赏花",
+          "踏青",
+          "避暑",
+          "银杏"
+        ],
+        "summary": "这里各景点风情别样,独树一帜,充分体现了人与自然和谐的美丽风光 人文景观 古石桥:位于廊坡顶景区北宫山庄前,清朝皇帝雍正的哥哥曾在此修建宅院与墓穴,在抗日与文... 北京市丰台区北宫国家森林公园 北宫国家森林公园始建于2002年10月,2005年12月被批准为国家森林公园,2007年4月28日正式对游客开放。同年被评为北京市和谐城乡游文明公园和丰台区八大旅游风景区。2008年被评为国家AAAA级旅游景区和北京市精品公园。2012年9月被国家林业局评为中国森林公园发展三十周年最具影响力森林公园。 公园位于北京市丰台区西北丘陵浅山区,占地面积200公顷,是距离市中心最近最大的国家森林公园。",
+        "lat": 39.865586,
+        "lng": 116.128948,
+        "source_url": "https://s.visitbeijing.com.cn/attraction/117723",
+        "district": "丰台区",
+        "level": "4A",
+        "n_sources": 2,
+        "theme_margin": 0.842,
+        "split": "train",
+        "fold": 2,
+        "source_record_id": "R01482",
+        "source_title": "北京市丰台区北宫国家森林公园",
+        "source_name": "北京旅游网 / Gitee machine_learning",
+        "source_type": "official_tourism_aggregated",
+        "dataset": "gitee-machine-learning",
+        "summary_source": "gitee_stage2_text_main"
+      },
+      {
+        "entity_id": "E01055",
+        "canonical_name": "清凉谷旅游风景区",
+        "city": "北京",
+        "theme": "自然山水",
+        "tags": [
+          "漂流",
+          "登山",
+          "赏花",
+          "踏青",
+          "避暑"
+        ],
+        "summary": "看瀑布飞洒,听山水叮咚,观飞流直下的宏伟气势,飞珠溅玉,清澈的湖水碧波荡漾 高山滑水 清凉谷高山滑水漂流项目全长超过3000米,落差高达200米,碟水造浪多达300处 景区介绍 清凉谷旅游风景区 清凉谷景区位于北京市密云区石城镇四合堂地区,距北京110公里,现正创国家4A级景区,是京郊第一家风景区超市,这里地处塞外,云蒙山阴坡,距北京东直门110公里。远离喧啸车水马龙的城市,独享大自然的清幽。它由清凉谷、千尺珍珠瀑两大部分组成,终年不断的白河水从景区门前流过,独特的地理位置和环境形成了这里凉爽的气候。它以云蒙三绝著称于云蒙诸景区",
+        "lat": 40.451417,
+        "lng": 116.590884,
+        "source_url": "https://s.visitbeijing.com.cn/attraction/101502",
+        "district": "密云区",
+        "level": "3A",
+        "n_sources": 2,
+        "theme_margin": 1,
+        "split": "val",
+        "fold": 1,
+        "source_record_id": "R01620",
+        "source_title": "清凉谷旅游风景区",
+        "source_name": "北京旅游网 / Gitee machine_learning",
+        "source_type": "official_tourism_aggregated",
+        "dataset": "gitee-machine-learning",
+        "summary_source": "gitee_stage2_text_main"
+      }
+    ]
+  }
+}

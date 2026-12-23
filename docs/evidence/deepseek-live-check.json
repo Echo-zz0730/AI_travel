@@ -1,0 +1,72 @@
+{
+  "checkedAt": "2026-12-21T11:19:39.912Z",
+  "method": "POST http://127.0.0.1:8892/api/chat (isolated PORT=8892; temporary SQLite; server-side root .env)",
+  "model": "deepseek-chat",
+  "provider": "deepseek",
+  "allRequestedOK": true,
+  "noSystemPromptInResponse": true,
+  "noSystemPromptField": true,
+  "calls": [
+    {
+      "personaId": "xiaolv",
+      "personaName": "小旅",
+      "engine": "deepseek-chat",
+      "provider": "deepseek",
+      "latency_ms": 946,
+      "retry_count": 0,
+      "note": "",
+      "reply": "杭州是一座适合慢慢逛的城，西湖边走走，再吃碗片儿川，就很满足啦。"
+    },
+    {
+      "personaId": "ayou",
+      "personaName": "阿游",
+      "engine": "deepseek-chat",
+      "provider": "deepseek",
+      "latency_ms": 453,
+      "retry_count": 0,
+      "note": "",
+      "reply": "杭州三天吃好玩好，片儿川葱包桧管够，西湖夜景走起，出发咯！"
+    },
+    {
+      "personaId": "laozhou",
+      "personaName": "老周",
+      "engine": "deepseek-chat",
+      "provider": "deepseek",
+      "latency_ms": 402,
+      "retry_count": 0,
+      "note": "",
+      "reply": "半城湖山半城烟火，杭州值得慢慢走，也值得好好吃。"
+    },
+    {
+      "personaId": "custom",
+      "personaName": "阿南",
+      "engine": "deepseek-chat",
+      "provider": "deepseek",
+      "latency_ms": 541,
+      "retry_count": 0,
+      "note": "",
+      "reply": "朋友，来杭州就对了，西湖边走走，片儿川来一碗，走，去看看。"
+    }
+  ],
+  "healthAfter": {
+    "model": "available",
+    "models": [
+      "deepseek-chat"
+    ],
+    "primaryProvider": "deepseek",
+    "personaPromptVersion": "deepseek-persona-v1",
+    "providersDeepseekConfigured": true,
+    "providersGlmConfigured": false,
+    "lastModelError": null,
+    "lastChatProvider": "deepseek",
+    "containsSystemPrompt": false
+  },
+  "safety": {
+    "apiKeyIncluded": false,
+    "systemPromptInResponse": false
+  },
+  "notes": [
+    "真实 DeepSeek API 调用的响应元数据摘录；临时库在验证后清理，不改变项目 server/data/travel.db 的 520 条知识或日志。",
+    "不包含 Key、Authorization 或完整 System Prompt。"
+  ]
+}

@@ -1,0 +1,74 @@
+[
+  {
+    "name": "郫县豆瓣",
+    "category": "非遗食品",
+    "summary": "以蚕豆和辣椒经“翻、晒、露”古法自然发酵酿成，酱香醇厚、红亮油润，被誉为“川菜之魂”，是川菜麻辣鲜香底味的关键。",
+    "area": "郫都区",
+    "source_url": "https://www.ihchina.cn/Article/Index/detail?id=14636",
+    "source_name": "中国非物质文化遗产网"
+  },
+  {
+    "name": "川菜烹饪技艺",
+    "category": "招牌菜",
+    "summary": "讲究“一菜一格、百菜百味”，善用麻辣，拥有鱼香、麻辣、家常等二十余种味型，小炒、干烧、火锅技法多样，是巴蜀饮食文化的代表。",
+    "area": "成都市",
+    "source_url": "https://wlt.sc.gov.cn/scwlt/hydt/2026/11/12/ec38608623594b86a6fc658bfeefd62c.shtml",
+    "source_name": "四川省文化和旅游厅"
+  },
+  {
+    "name": "四川火锅",
+    "category": "招牌菜",
+    "summary": "麻辣汤底翻滚沸腾，涮煮毛肚、鸭肠等食材，麻、辣、鲜、香交融，是成都人聚餐离不开的市井烟火味道。",
+    "area": "彭州市",
+    "source_url": "https://www.sc.gov.cn/10462/zfwjts/2023/4/10/215704f5030646e085164a70244f6153/files/%E5%B7%9D%E5%BA%9C%E5%87%BD66%E5%8F%B7%E5%85%AC%E5%BC%80%E7%89%88.pdf",
+    "source_name": "四川省人民政府"
+  },
+  {
+    "name": "韩包子",
+    "category": "小吃",
+    "summary": "皮薄馅足、汤汁鲜美的传统肉包子，蒸制讲究，是成都久负盛名的面点小吃。",
+    "area": "成都市",
+    "source_url": "https://www.sc.gov.cn/10462/zfwjts/2023/4/10/215704f5030646e085164a70244f6153/files/%E5%B7%9D%E5%BA%9C%E5%87%BD66%E5%8F%B7%E5%85%AC%E5%BC%80%E7%89%88.pdf",
+    "source_name": "四川省人民政府"
+  },
+  {
+    "name": "双流老妈兔头",
+    "category": "小吃",
+    "summary": "以多种香料卤制入味，麻辣鲜香、啃食有嚼劲，是成都街头极具人气的风味小吃。",
+    "area": "双流区",
+    "source_url": "https://www.sc.gov.cn/10462/zfwjts/2023/4/10/215704f5030646e085164a70244f6153/files/%E5%B7%9D%E5%BA%9C%E5%87%BD66%E5%8F%B7%E5%85%AC%E5%BC%80%E7%89%88.pdf",
+    "source_name": "四川省人民政府"
+  },
+  {
+    "name": "简阳羊肉汤",
+    "category": "招牌菜",
+    "summary": "以本地优质羊肉慢火熬汤，汤色乳白、鲜而不膻，冬日暖身，是简阳人待客的招牌汤菜。",
+    "area": "简阳市",
+    "source_url": "https://www.sc.gov.cn/10462/zfwjts/2023/4/10/215704f5030646e085164a70244f6153/files/%E5%B7%9D%E5%BA%9C%E5%87%BD66%E5%8F%B7%E5%85%AC%E5%BC%80%E7%89%88.pdf",
+    "source_name": "四川省人民政府"
+  },
+  {
+    "name": "成都肥肠粉",
+    "category": "小吃",
+    "summary": "红薯粉爽滑筋道，配以卤制肥肠与麻辣红油，酸辣开胃，是成都人爱吃的市井小吃。",
+    "area": "成都市",
+    "source_url": "https://www.sc.gov.cn/10462/zfwjts/2023/4/10/215704f5030646e085164a70244f6153/files/%E5%B7%9D%E5%BA%9C%E5%87%BD66%E5%8F%B7%E5%85%AC%E5%BC%80%E7%89%88.pdf",
+    "source_name": "四川省人民政府"
+  },
+  {
+    "name": "龙抄手",
+    "category": "小吃",
+    "summary": "皮薄如纸、馅嫩汤鲜的川味馄饨，清汤或红油皆宜，是成都传统名小吃。",
+    "area": "成都市",
+    "source_url": "https://www.sc.gov.cn/scszfgb/ronghupload/2026/202602/20260204/2026020409542665323.pdf",
+    "source_name": "四川省人民政府"
+  },
+  {
+    "name": "新繁泡菜",
+    "category": "非遗食品",
+    "summary": "以时令蔬菜经老坛盐水发酵，酸爽脆嫩、开胃解腻，是川菜佐餐和调味的传统腌菜。",
+    "area": "新都区",
+    "source_url": "https://www.sc.gov.cn/scszfgb/ronghupload/2026/202602/20260204/2026020409542665323.pdf",
+    "source_name": "四川省人民政府"
+  }
+]
